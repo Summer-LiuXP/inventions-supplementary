@@ -1,0 +1,21 @@
+dataset,model,gate,provenance,eta,validation_mse,updates,mixture_w_fast
+ETTh1,Residual Ridge-ARX (gated),0.4,exact original validation algorithm replay; no test selection,,,,
+ETTh1,DLinear-style residual (gated),0.45,exact original validation algorithm replay; no test selection,,,,
+ETTh1,Delayed online SGD residual,0.4,exact original validation algorithm replay; no test selection,0.0,4.874302175084765,3452.0,
+ETTh1,Delayed fast-slow residual,0.4,exact original validation algorithm replay; no test selection,0.0,,3452.0,0.0
+ETTh2,Residual Ridge-ARX (gated),0.65,exact original validation algorithm replay; no test selection,,,,
+ETTh2,DLinear-style residual (gated),0.8,exact original validation algorithm replay; no test selection,,,,
+ETTh2,Delayed online SGD residual,0.65,exact original validation algorithm replay; no test selection,0.0,12.50210144073761,3452.0,
+ETTh2,Delayed fast-slow residual,0.65,exact original validation algorithm replay; no test selection,0.0,,3452.0,1.0
+ETTm1,Residual Ridge-ARX (gated),0.35000000000000003,exact original validation algorithm replay; no test selection,,,,
+ETTm1,DLinear-style residual (gated),0.45,exact original validation algorithm replay; no test selection,,,,
+ETTm1,Delayed online SGD residual,0.35000000000000003,exact original validation algorithm replay; no test selection,0.0,4.898098452571841,3452.0,
+ETTm1,Delayed fast-slow residual,0.35000000000000003,exact original validation algorithm replay; no test selection,0.0,,3452.0,1.0
+ETTSwitch,Residual Ridge-ARX (gated),0.15000000000000002,exact original validation algorithm replay; no test selection,,,,
+ETTSwitch,DLinear-style residual (gated),0.30000000000000004,exact original validation algorithm replay; no test selection,,,,
+ETTSwitch,Delayed online SGD residual,0.4,exact original validation algorithm replay; no test selection,5e-05,6.3545238855253965,3168.0,
+ETTSwitch,Delayed fast-slow residual,0.4,exact original validation algorithm replay; no test selection,5e-05,,3168.0,1.0
+ControlledDrift,Residual Ridge-ARX (gated),1.0,exact original validation algorithm replay; no test selection,,,,
+ControlledDrift,DLinear-style residual (gated),1.0,exact original validation algorithm replay; no test selection,,,,
+ControlledDrift,Delayed online SGD residual,1.0,exact original validation algorithm replay; no test selection,0.0002,0.1170395517938723,2368.0,
+ControlledDrift,Delayed fast-slow residual,1.0,exact original validation algorithm replay; no test selection,0.0002,,2368.0,0.9

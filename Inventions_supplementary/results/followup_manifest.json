@@ -1,0 +1,129 @@
+{
+  "design_date": "2026-11-19",
+  "corrected_run_date": "2026-11-20",
+  "status": "follow-up after inspecting earlier results; no preregistration claimed",
+  "schedule_seeds": [
+    20261117,
+    20261118,
+    20261119,
+    20261120,
+    20261121
+  ],
+  "model_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    29,
+    42,
+    61,
+    89,
+    101,
+    202,
+    303
+  ],
+  "natural_policy": "target_budget=None; no equalizer or future-run budget",
+  "inference": "Five schedule-level means, averaging the same 20 initialization seeds; fixed baseline noise seed 7. Intervals are exploratory conditional summaries, not population inference over transformers.",
+  "script_sha256": "55478a309d1badc80b60b83ba14c53884716b33ee2d7c14d8ab1f2e29ab0869d",
+  "natural_stats": [
+    {
+      "comparison": "AE-RPA combined minus Static RPA (gated)",
+      "n_schedules": 5,
+      "mean_difference": -0.059929775236958395,
+      "ci95_low": -0.08029976793480731,
+      "ci95_high": -0.03955978253910948,
+      "t_p": 0.0012229121808045068,
+      "wilcoxon_p": 0.0625,
+      "positive_schedules": 0,
+      "negative_schedules": 5
+    },
+    {
+      "comparison": "AE-RPA combined minus Periodic-refresh-only",
+      "n_schedules": 5,
+      "mean_difference": -0.00041452357470088684,
+      "ci95_low": -0.0005519976807565982,
+      "ci95_high": -0.00027704946864517553,
+      "t_p": 0.0011134238758029223,
+      "wilcoxon_p": 0.0625,
+      "positive_schedules": 0,
+      "negative_schedules": 5
+    },
+    {
+      "comparison": "Drift-refresh-only minus Periodic-refresh-only",
+      "n_schedules": 5,
+      "mean_difference": 9.335479492489362e-05,
+      "ci95_low": -6.951947608362905e-05,
+      "ci95_high": 0.0002562290659334163,
+      "t_p": 0.18673655064841246,
+      "wilcoxon_p": 0.3125,
+      "positive_schedules": 4,
+      "negative_schedules": 1
+    },
+    {
+      "comparison": "AE-RPA combined minus Local-update-only",
+      "n_schedules": 5,
+      "mean_difference": -0.0009361910365063064,
+      "ci95_low": -0.0013045996131793003,
+      "ci95_high": -0.0005677824598333125,
+      "t_p": 0.0021282441359423234,
+      "wilcoxon_p": 0.0625,
+      "positive_schedules": 0,
+      "negative_schedules": 5
+    }
+  ],
+  "original_budget_stats": [
+    {
+      "comparison": "AE-RPA combined minus Static RPA (gated)",
+      "n_schedules": 5,
+      "mean_difference": -0.059929775236958395,
+      "ci95_low": -0.08029976793480731,
+      "ci95_high": -0.03955978253910948,
+      "t_p": 0.0012229121808045068,
+      "wilcoxon_p": 0.0625,
+      "positive_schedules": 0,
+      "negative_schedules": 5
+    },
+    {
+      "comparison": "AE-RPA combined minus Periodic-refresh-only",
+      "n_schedules": 5,
+      "mean_difference": 0.0009969233777944008,
+      "ci95_low": 0.0005776811505323407,
+      "ci95_high": 0.001416165605056461,
+      "t_p": 0.002727350637070236,
+      "wilcoxon_p": 0.0625,
+      "positive_schedules": 5,
+      "negative_schedules": 0
+    },
+    {
+      "comparison": "Drift-refresh-only minus Periodic-refresh-only",
+      "n_schedules": 5,
+      "mean_difference": 0.001006278606041322,
+      "ci95_low": -0.001440680841797323,
+      "ci95_high": 0.003453238053879967,
+      "t_p": 0.31725550558086213,
+      "wilcoxon_p": 0.3125,
+      "positive_schedules": 4,
+      "negative_schedules": 1
+    },
+    {
+      "comparison": "AE-RPA combined minus Local-update-only",
+      "n_schedules": 5,
+      "mean_difference": 0.0006734703018703492,
+      "ci95_low": 0.00010309160836406088,
+      "ci95_high": 0.0012438489953766375,
+      "t_p": 0.03055051374679849,
+      "wilcoxon_p": 0.0625,
+      "positive_schedules": 5,
+      "negative_schedules": 0
+    }
+  ]
+}

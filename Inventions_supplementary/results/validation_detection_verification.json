@@ -1,0 +1,24 @@
+{
+  "blind_rows": 2535,
+  "lambda_replay_max_abs": 1.1102230246251563e-16,
+  "original_deterministic_RMSE_replay_max_abs": 4.440892098500626e-16,
+  "persistence_rows": 30,
+  "figure3_models": [
+    "Persistence",
+    "Delayed online SGD residual",
+    "Delayed fast-slow residual",
+    "Static RPA observer (gated)",
+    "AE-RPA observer (gated)",
+    "Local-update-only",
+    "Periodic-refresh-only",
+    "Drift-refresh-only"
+  ],
+  "unchanged_primary_CSVs": [
+    "metrics_by_dataset_seed.csv",
+    "metrics_summary_by_dataset.csv",
+    "predictions_seed42_by_dataset.csv",
+    "communication_by_dataset_seed.csv"
+  ],
+  "public_figure_original": true,
+  "script_syntax": "pass"
+}

@@ -1,0 +1,961 @@
+schedule_seed,model_seed,model,switch_index,switch_row,detected,detection_delay_hours
+20261117,1,AE-RPA combined,1,9910,True,1.0
+20261117,1,AE-RPA combined,2,10142,False,
+20261117,1,AE-RPA combined,3,10845,True,15.0
+20261117,1,AE-RPA combined,4,11170,True,26.0
+20261117,1,AE-RPA combined,5,11481,True,1.0
+20261117,1,Drift-refresh-only,1,9910,True,1.0
+20261117,1,Drift-refresh-only,2,10142,False,
+20261117,1,Drift-refresh-only,3,10845,True,15.0
+20261117,1,Drift-refresh-only,4,11170,True,26.0
+20261117,1,Drift-refresh-only,5,11481,True,1.0
+20261117,2,AE-RPA combined,1,9910,True,1.0
+20261117,2,AE-RPA combined,2,10142,False,
+20261117,2,AE-RPA combined,3,10845,True,2.0
+20261117,2,AE-RPA combined,4,11170,True,13.0
+20261117,2,AE-RPA combined,5,11481,True,1.0
+20261117,2,Drift-refresh-only,1,9910,True,1.0
+20261117,2,Drift-refresh-only,2,10142,False,
+20261117,2,Drift-refresh-only,3,10845,True,0.0
+20261117,2,Drift-refresh-only,4,11170,True,11.0
+20261117,2,Drift-refresh-only,5,11481,True,1.0
+20261117,3,AE-RPA combined,1,9910,True,5.0
+20261117,3,AE-RPA combined,2,10142,False,
+20261117,3,AE-RPA combined,3,10845,True,1.0
+20261117,3,AE-RPA combined,4,11170,True,12.0
+20261117,3,AE-RPA combined,5,11481,True,0.0
+20261117,3,Drift-refresh-only,1,9910,True,5.0
+20261117,3,Drift-refresh-only,2,10142,False,
+20261117,3,Drift-refresh-only,3,10845,True,1.0
+20261117,3,Drift-refresh-only,4,11170,True,12.0
+20261117,3,Drift-refresh-only,5,11481,True,0.0
+20261117,4,AE-RPA combined,1,9910,True,5.0
+20261117,4,AE-RPA combined,2,10142,False,
+20261117,4,AE-RPA combined,3,10845,True,161.0
+20261117,4,AE-RPA combined,4,11170,True,4.0
+20261117,4,AE-RPA combined,5,11481,True,1.0
+20261117,4,Drift-refresh-only,1,9910,True,5.0
+20261117,4,Drift-refresh-only,2,10142,False,
+20261117,4,Drift-refresh-only,3,10845,True,161.0
+20261117,4,Drift-refresh-only,4,11170,True,4.0
+20261117,4,Drift-refresh-only,5,11481,True,1.0
+20261117,5,AE-RPA combined,1,9910,True,21.0
+20261117,5,AE-RPA combined,2,10142,False,
+20261117,5,AE-RPA combined,3,10845,True,1.0
+20261117,5,AE-RPA combined,4,11170,True,12.0
+20261117,5,AE-RPA combined,5,11481,True,1.0
+20261117,5,Drift-refresh-only,1,9910,True,21.0
+20261117,5,Drift-refresh-only,2,10142,False,
+20261117,5,Drift-refresh-only,3,10845,True,1.0
+20261117,5,Drift-refresh-only,4,11170,True,12.0
+20261117,5,Drift-refresh-only,5,11481,True,1.0
+20261117,6,AE-RPA combined,1,9910,True,0.0
+20261117,6,AE-RPA combined,2,10142,False,
+20261117,6,AE-RPA combined,3,10845,True,1.0
+20261117,6,AE-RPA combined,4,11170,True,12.0
+20261117,6,AE-RPA combined,5,11481,True,1.0
+20261117,6,Drift-refresh-only,1,9910,True,0.0
+20261117,6,Drift-refresh-only,2,10142,False,
+20261117,6,Drift-refresh-only,3,10845,True,1.0
+20261117,6,Drift-refresh-only,4,11170,True,12.0
+20261117,6,Drift-refresh-only,5,11481,True,1.0
+20261117,7,AE-RPA combined,1,9910,True,1.0
+20261117,7,AE-RPA combined,2,10142,False,
+20261117,7,AE-RPA combined,3,10845,True,1.0
+20261117,7,AE-RPA combined,4,11170,True,12.0
+20261117,7,AE-RPA combined,5,11481,True,1.0
+20261117,7,Drift-refresh-only,1,9910,True,1.0
+20261117,7,Drift-refresh-only,2,10142,False,
+20261117,7,Drift-refresh-only,3,10845,True,1.0
+20261117,7,Drift-refresh-only,4,11170,True,12.0
+20261117,7,Drift-refresh-only,5,11481,True,1.0
+20261117,8,AE-RPA combined,1,9910,True,5.0
+20261117,8,AE-RPA combined,2,10142,False,
+20261117,8,AE-RPA combined,3,10845,True,18.0
+20261117,8,AE-RPA combined,4,11170,True,29.0
+20261117,8,AE-RPA combined,5,11481,True,0.0
+20261117,8,Drift-refresh-only,1,9910,True,5.0
+20261117,8,Drift-refresh-only,2,10142,False,
+20261117,8,Drift-refresh-only,3,10845,True,18.0
+20261117,8,Drift-refresh-only,4,11170,True,29.0
+20261117,8,Drift-refresh-only,5,11481,True,0.0
+20261117,9,AE-RPA combined,1,9910,True,0.0
+20261117,9,AE-RPA combined,2,10142,False,
+20261117,9,AE-RPA combined,3,10845,True,1.0
+20261117,9,AE-RPA combined,4,11170,True,12.0
+20261117,9,AE-RPA combined,5,11481,True,0.0
+20261117,9,Drift-refresh-only,1,9910,True,0.0
+20261117,9,Drift-refresh-only,2,10142,False,
+20261117,9,Drift-refresh-only,3,10845,True,1.0
+20261117,9,Drift-refresh-only,4,11170,True,12.0
+20261117,9,Drift-refresh-only,5,11481,True,0.0
+20261117,10,AE-RPA combined,1,9910,True,1.0
+20261117,10,AE-RPA combined,2,10142,False,
+20261117,10,AE-RPA combined,3,10845,True,159.0
+20261117,10,AE-RPA combined,4,11170,True,2.0
+20261117,10,AE-RPA combined,5,11481,True,1.0
+20261117,10,Drift-refresh-only,1,9910,True,1.0
+20261117,10,Drift-refresh-only,2,10142,False,
+20261117,10,Drift-refresh-only,3,10845,True,160.0
+20261117,10,Drift-refresh-only,4,11170,True,3.0
+20261117,10,Drift-refresh-only,5,11481,True,1.0
+20261117,11,AE-RPA combined,1,9910,True,3.0
+20261117,11,AE-RPA combined,2,10142,False,
+20261117,11,AE-RPA combined,3,10845,True,2.0
+20261117,11,AE-RPA combined,4,11170,True,13.0
+20261117,11,AE-RPA combined,5,11481,True,0.0
+20261117,11,Drift-refresh-only,1,9910,True,3.0
+20261117,11,Drift-refresh-only,2,10142,False,
+20261117,11,Drift-refresh-only,3,10845,True,2.0
+20261117,11,Drift-refresh-only,4,11170,True,13.0
+20261117,11,Drift-refresh-only,5,11481,True,0.0
+20261117,12,AE-RPA combined,1,9910,True,3.0
+20261117,12,AE-RPA combined,2,10142,True,107.0
+20261117,12,AE-RPA combined,3,10845,True,159.0
+20261117,12,AE-RPA combined,4,11170,True,2.0
+20261117,12,AE-RPA combined,5,11481,True,0.0
+20261117,12,Drift-refresh-only,1,9910,True,3.0
+20261117,12,Drift-refresh-only,2,10142,True,107.0
+20261117,12,Drift-refresh-only,3,10845,True,159.0
+20261117,12,Drift-refresh-only,4,11170,True,2.0
+20261117,12,Drift-refresh-only,5,11481,True,1.0
+20261117,13,AE-RPA combined,1,9910,True,11.0
+20261117,13,AE-RPA combined,2,10142,False,
+20261117,13,AE-RPA combined,3,10845,True,1.0
+20261117,13,AE-RPA combined,4,11170,True,12.0
+20261117,13,AE-RPA combined,5,11481,True,1.0
+20261117,13,Drift-refresh-only,1,9910,True,11.0
+20261117,13,Drift-refresh-only,2,10142,False,
+20261117,13,Drift-refresh-only,3,10845,True,1.0
+20261117,13,Drift-refresh-only,4,11170,True,12.0
+20261117,13,Drift-refresh-only,5,11481,True,1.0
+20261117,29,AE-RPA combined,1,9910,True,0.0
+20261117,29,AE-RPA combined,2,10142,True,104.0
+20261117,29,AE-RPA combined,3,10845,True,1.0
+20261117,29,AE-RPA combined,4,11170,True,12.0
+20261117,29,AE-RPA combined,5,11481,True,1.0
+20261117,29,Drift-refresh-only,1,9910,True,0.0
+20261117,29,Drift-refresh-only,2,10142,True,104.0
+20261117,29,Drift-refresh-only,3,10845,True,1.0
+20261117,29,Drift-refresh-only,4,11170,True,12.0
+20261117,29,Drift-refresh-only,5,11481,True,1.0
+20261117,42,AE-RPA combined,1,9910,True,163.0
+20261117,42,AE-RPA combined,2,10142,False,
+20261117,42,AE-RPA combined,3,10845,True,1.0
+20261117,42,AE-RPA combined,4,11170,True,12.0
+20261117,42,AE-RPA combined,5,11481,True,1.0
+20261117,42,Drift-refresh-only,1,9910,True,163.0
+20261117,42,Drift-refresh-only,2,10142,False,
+20261117,42,Drift-refresh-only,3,10845,True,1.0
+20261117,42,Drift-refresh-only,4,11170,True,12.0
+20261117,42,Drift-refresh-only,5,11481,True,1.0
+20261117,61,AE-RPA combined,1,9910,True,25.0
+20261117,61,AE-RPA combined,2,10142,False,
+20261117,61,AE-RPA combined,3,10845,True,1.0
+20261117,61,AE-RPA combined,4,11170,True,12.0
+20261117,61,AE-RPA combined,5,11481,True,1.0
+20261117,61,Drift-refresh-only,1,9910,True,25.0
+20261117,61,Drift-refresh-only,2,10142,False,
+20261117,61,Drift-refresh-only,3,10845,True,1.0
+20261117,61,Drift-refresh-only,4,11170,True,12.0
+20261117,61,Drift-refresh-only,5,11481,True,1.0
+20261117,89,AE-RPA combined,1,9910,True,164.0
+20261117,89,AE-RPA combined,2,10142,False,
+20261117,89,AE-RPA combined,3,10845,True,2.0
+20261117,89,AE-RPA combined,4,11170,True,13.0
+20261117,89,AE-RPA combined,5,11481,True,1.0
+20261117,89,Drift-refresh-only,1,9910,True,164.0
+20261117,89,Drift-refresh-only,2,10142,False,
+20261117,89,Drift-refresh-only,3,10845,True,2.0
+20261117,89,Drift-refresh-only,4,11170,True,13.0
+20261117,89,Drift-refresh-only,5,11481,True,1.0
+20261117,101,AE-RPA combined,1,9910,True,5.0
+20261117,101,AE-RPA combined,2,10142,False,
+20261117,101,AE-RPA combined,3,10845,True,1.0
+20261117,101,AE-RPA combined,4,11170,True,12.0
+20261117,101,AE-RPA combined,5,11481,True,0.0
+20261117,101,Drift-refresh-only,1,9910,True,5.0
+20261117,101,Drift-refresh-only,2,10142,False,
+20261117,101,Drift-refresh-only,3,10845,True,1.0
+20261117,101,Drift-refresh-only,4,11170,True,12.0
+20261117,101,Drift-refresh-only,5,11481,True,0.0
+20261117,202,AE-RPA combined,1,9910,True,5.0
+20261117,202,AE-RPA combined,2,10142,False,
+20261117,202,AE-RPA combined,3,10845,True,1.0
+20261117,202,AE-RPA combined,4,11170,True,12.0
+20261117,202,AE-RPA combined,5,11481,True,1.0
+20261117,202,Drift-refresh-only,1,9910,True,5.0
+20261117,202,Drift-refresh-only,2,10142,False,
+20261117,202,Drift-refresh-only,3,10845,True,1.0
+20261117,202,Drift-refresh-only,4,11170,True,12.0
+20261117,202,Drift-refresh-only,5,11481,True,1.0
+20261117,303,AE-RPA combined,1,9910,True,2.0
+20261117,303,AE-RPA combined,2,10142,False,
+20261117,303,AE-RPA combined,3,10845,True,1.0
+20261117,303,AE-RPA combined,4,11170,True,12.0
+20261117,303,AE-RPA combined,5,11481,True,95.0
+20261117,303,Drift-refresh-only,1,9910,True,2.0
+20261117,303,Drift-refresh-only,2,10142,False,
+20261117,303,Drift-refresh-only,3,10845,True,1.0
+20261117,303,Drift-refresh-only,4,11170,True,12.0
+20261117,303,Drift-refresh-only,5,11481,True,95.0
+20261118,1,AE-RPA combined,1,9722,True,14.0
+20261118,1,AE-RPA combined,2,10025,True,47.0
+20261118,1,AE-RPA combined,3,10462,True,138.0
+20261118,1,AE-RPA combined,4,11082,True,22.0
+20261118,1,AE-RPA combined,5,11459,True,136.0
+20261118,1,AE-RPA combined,6,11905,True,26.0
+20261118,1,Drift-refresh-only,1,9722,True,14.0
+20261118,1,Drift-refresh-only,2,10025,True,47.0
+20261118,1,Drift-refresh-only,3,10462,True,138.0
+20261118,1,Drift-refresh-only,4,11082,True,22.0
+20261118,1,Drift-refresh-only,5,11459,True,136.0
+20261118,1,Drift-refresh-only,6,11905,True,26.0
+20261118,2,AE-RPA combined,1,9722,True,14.0
+20261118,2,AE-RPA combined,2,10025,True,47.0
+20261118,2,AE-RPA combined,3,10462,True,2.0
+20261118,2,AE-RPA combined,4,11082,False,
+20261118,2,AE-RPA combined,5,11459,True,0.0
+20261118,2,AE-RPA combined,6,11905,False,
+20261118,2,Drift-refresh-only,1,9722,True,14.0
+20261118,2,Drift-refresh-only,2,10025,True,47.0
+20261118,2,Drift-refresh-only,3,10462,True,2.0
+20261118,2,Drift-refresh-only,4,11082,False,
+20261118,2,Drift-refresh-only,5,11459,True,0.0
+20261118,2,Drift-refresh-only,6,11905,True,63.0
+20261118,3,AE-RPA combined,1,9722,True,14.0
+20261118,3,AE-RPA combined,2,10025,True,47.0
+20261118,3,AE-RPA combined,3,10462,True,162.0
+20261118,3,AE-RPA combined,4,11082,True,46.0
+20261118,3,AE-RPA combined,5,11459,True,135.0
+20261118,3,AE-RPA combined,6,11905,True,25.0
+20261118,3,Drift-refresh-only,1,9722,True,14.0
+20261118,3,Drift-refresh-only,2,10025,True,47.0
+20261118,3,Drift-refresh-only,3,10462,True,162.0
+20261118,3,Drift-refresh-only,4,11082,True,46.0
+20261118,3,Drift-refresh-only,5,11459,True,135.0
+20261118,3,Drift-refresh-only,6,11905,True,25.0
+20261118,4,AE-RPA combined,1,9722,True,14.0
+20261118,4,AE-RPA combined,2,10025,True,47.0
+20261118,4,AE-RPA combined,3,10462,True,3.0
+20261118,4,AE-RPA combined,4,11082,True,55.0
+20261118,4,AE-RPA combined,5,11459,True,119.0
+20261118,4,AE-RPA combined,6,11905,True,9.0
+20261118,4,Drift-refresh-only,1,9722,True,14.0
+20261118,4,Drift-refresh-only,2,10025,True,47.0
+20261118,4,Drift-refresh-only,3,10462,True,3.0
+20261118,4,Drift-refresh-only,4,11082,True,55.0
+20261118,4,Drift-refresh-only,5,11459,True,119.0
+20261118,4,Drift-refresh-only,6,11905,True,9.0
+20261118,5,AE-RPA combined,1,9722,True,14.0
+20261118,5,AE-RPA combined,2,10025,True,47.0
+20261118,5,AE-RPA combined,3,10462,True,143.0
+20261118,5,AE-RPA combined,4,11082,True,27.0
+20261118,5,AE-RPA combined,5,11459,True,127.0
+20261118,5,AE-RPA combined,6,11905,True,18.0
+20261118,5,Drift-refresh-only,1,9722,True,14.0
+20261118,5,Drift-refresh-only,2,10025,True,47.0
+20261118,5,Drift-refresh-only,3,10462,True,143.0
+20261118,5,Drift-refresh-only,4,11082,True,27.0
+20261118,5,Drift-refresh-only,5,11459,True,127.0
+20261118,5,Drift-refresh-only,6,11905,True,18.0
+20261118,6,AE-RPA combined,1,9722,True,14.0
+20261118,6,AE-RPA combined,2,10025,True,47.0
+20261118,6,AE-RPA combined,3,10462,True,154.0
+20261118,6,AE-RPA combined,4,11082,True,38.0
+20261118,6,AE-RPA combined,5,11459,True,1.0
+20261118,6,AE-RPA combined,6,11905,True,59.0
+20261118,6,Drift-refresh-only,1,9722,True,14.0
+20261118,6,Drift-refresh-only,2,10025,True,47.0
+20261118,6,Drift-refresh-only,3,10462,True,154.0
+20261118,6,Drift-refresh-only,4,11082,True,38.0
+20261118,6,Drift-refresh-only,5,11459,True,1.0
+20261118,6,Drift-refresh-only,6,11905,True,59.0
+20261118,7,AE-RPA combined,1,9722,True,14.0
+20261118,7,AE-RPA combined,2,10025,True,47.0
+20261118,7,AE-RPA combined,3,10462,True,143.0
+20261118,7,AE-RPA combined,4,11082,True,27.0
+20261118,7,AE-RPA combined,5,11459,True,1.0
+20261118,7,AE-RPA combined,6,11905,True,59.0
+20261118,7,Drift-refresh-only,1,9722,True,14.0
+20261118,7,Drift-refresh-only,2,10025,True,47.0
+20261118,7,Drift-refresh-only,3,10462,True,143.0
+20261118,7,Drift-refresh-only,4,11082,True,27.0
+20261118,7,Drift-refresh-only,5,11459,True,1.0
+20261118,7,Drift-refresh-only,6,11905,True,59.0
+20261118,8,AE-RPA combined,1,9722,True,14.0
+20261118,8,AE-RPA combined,2,10025,True,47.0
+20261118,8,AE-RPA combined,3,10462,True,2.0
+20261118,8,AE-RPA combined,4,11082,False,
+20261118,8,AE-RPA combined,5,11459,True,122.0
+20261118,8,AE-RPA combined,6,11905,True,12.0
+20261118,8,Drift-refresh-only,1,9722,True,14.0
+20261118,8,Drift-refresh-only,2,10025,True,47.0
+20261118,8,Drift-refresh-only,3,10462,True,2.0
+20261118,8,Drift-refresh-only,4,11082,False,
+20261118,8,Drift-refresh-only,5,11459,True,122.0
+20261118,8,Drift-refresh-only,6,11905,True,12.0
+20261118,9,AE-RPA combined,1,9722,True,14.0
+20261118,9,AE-RPA combined,2,10025,True,47.0
+20261118,9,AE-RPA combined,3,10462,True,141.0
+20261118,9,AE-RPA combined,4,11082,True,25.0
+20261118,9,AE-RPA combined,5,11459,True,122.0
+20261118,9,AE-RPA combined,6,11905,True,12.0
+20261118,9,Drift-refresh-only,1,9722,True,14.0
+20261118,9,Drift-refresh-only,2,10025,True,47.0
+20261118,9,Drift-refresh-only,3,10462,True,141.0
+20261118,9,Drift-refresh-only,4,11082,True,25.0
+20261118,9,Drift-refresh-only,5,11459,True,122.0
+20261118,9,Drift-refresh-only,6,11905,True,12.0
+20261118,10,AE-RPA combined,1,9722,True,14.0
+20261118,10,AE-RPA combined,2,10025,True,47.0
+20261118,10,AE-RPA combined,3,10462,True,129.0
+20261118,10,AE-RPA combined,4,11082,True,13.0
+20261118,10,AE-RPA combined,5,11459,True,122.0
+20261118,10,AE-RPA combined,6,11905,True,14.0
+20261118,10,Drift-refresh-only,1,9722,True,14.0
+20261118,10,Drift-refresh-only,2,10025,True,47.0
+20261118,10,Drift-refresh-only,3,10462,True,129.0
+20261118,10,Drift-refresh-only,4,11082,True,13.0
+20261118,10,Drift-refresh-only,5,11459,True,122.0
+20261118,10,Drift-refresh-only,6,11905,True,14.0
+20261118,11,AE-RPA combined,1,9722,True,14.0
+20261118,11,AE-RPA combined,2,10025,True,47.0
+20261118,11,AE-RPA combined,3,10462,True,2.0
+20261118,11,AE-RPA combined,4,11082,True,81.0
+20261118,11,AE-RPA combined,5,11459,True,0.0
+20261118,11,AE-RPA combined,6,11905,True,58.0
+20261118,11,Drift-refresh-only,1,9722,True,14.0
+20261118,11,Drift-refresh-only,2,10025,True,47.0
+20261118,11,Drift-refresh-only,3,10462,True,2.0
+20261118,11,Drift-refresh-only,4,11082,True,81.0
+20261118,11,Drift-refresh-only,5,11459,True,0.0
+20261118,11,Drift-refresh-only,6,11905,True,58.0
+20261118,12,AE-RPA combined,1,9722,True,14.0
+20261118,12,AE-RPA combined,2,10025,True,47.0
+20261118,12,AE-RPA combined,3,10462,True,143.0
+20261118,12,AE-RPA combined,4,11082,True,27.0
+20261118,12,AE-RPA combined,5,11459,True,122.0
+20261118,12,AE-RPA combined,6,11905,True,12.0
+20261118,12,Drift-refresh-only,1,9722,True,14.0
+20261118,12,Drift-refresh-only,2,10025,True,47.0
+20261118,12,Drift-refresh-only,3,10462,True,143.0
+20261118,12,Drift-refresh-only,4,11082,True,27.0
+20261118,12,Drift-refresh-only,5,11459,True,122.0
+20261118,12,Drift-refresh-only,6,11905,True,12.0
+20261118,13,AE-RPA combined,1,9722,True,14.0
+20261118,13,AE-RPA combined,2,10025,True,47.0
+20261118,13,AE-RPA combined,3,10462,True,3.0
+20261118,13,AE-RPA combined,4,11082,False,
+20261118,13,AE-RPA combined,5,11459,True,1.0
+20261118,13,AE-RPA combined,6,11905,False,
+20261118,13,Drift-refresh-only,1,9722,True,14.0
+20261118,13,Drift-refresh-only,2,10025,True,47.0
+20261118,13,Drift-refresh-only,3,10462,True,3.0
+20261118,13,Drift-refresh-only,4,11082,False,
+20261118,13,Drift-refresh-only,5,11459,True,1.0
+20261118,13,Drift-refresh-only,6,11905,True,59.0
+20261118,29,AE-RPA combined,1,9722,True,14.0
+20261118,29,AE-RPA combined,2,10025,True,47.0
+20261118,29,AE-RPA combined,3,10462,True,2.0
+20261118,29,AE-RPA combined,4,11082,True,54.0
+20261118,29,AE-RPA combined,5,11459,True,127.0
+20261118,29,AE-RPA combined,6,11905,True,17.0
+20261118,29,Drift-refresh-only,1,9722,True,14.0
+20261118,29,Drift-refresh-only,2,10025,True,47.0
+20261118,29,Drift-refresh-only,3,10462,True,2.0
+20261118,29,Drift-refresh-only,4,11082,True,54.0
+20261118,29,Drift-refresh-only,5,11459,True,127.0
+20261118,29,Drift-refresh-only,6,11905,True,17.0
+20261118,42,AE-RPA combined,1,9722,True,14.0
+20261118,42,AE-RPA combined,2,10025,True,47.0
+20261118,42,AE-RPA combined,3,10462,True,3.0
+20261118,42,AE-RPA combined,4,11082,True,153.0
+20261118,42,AE-RPA combined,5,11459,True,116.0
+20261118,42,AE-RPA combined,6,11905,True,6.0
+20261118,42,Drift-refresh-only,1,9722,True,14.0
+20261118,42,Drift-refresh-only,2,10025,True,47.0
+20261118,42,Drift-refresh-only,3,10462,True,3.0
+20261118,42,Drift-refresh-only,4,11082,True,153.0
+20261118,42,Drift-refresh-only,5,11459,True,116.0
+20261118,42,Drift-refresh-only,6,11905,True,6.0
+20261118,61,AE-RPA combined,1,9722,True,14.0
+20261118,61,AE-RPA combined,2,10025,True,47.0
+20261118,61,AE-RPA combined,3,10462,True,2.0
+20261118,61,AE-RPA combined,4,11082,True,54.0
+20261118,61,AE-RPA combined,5,11459,True,117.0
+20261118,61,AE-RPA combined,6,11905,True,7.0
+20261118,61,Drift-refresh-only,1,9722,True,14.0
+20261118,61,Drift-refresh-only,2,10025,True,47.0
+20261118,61,Drift-refresh-only,3,10462,True,2.0
+20261118,61,Drift-refresh-only,4,11082,True,54.0
+20261118,61,Drift-refresh-only,5,11459,True,117.0
+20261118,61,Drift-refresh-only,6,11905,True,7.0
+20261118,89,AE-RPA combined,1,9722,True,14.0
+20261118,89,AE-RPA combined,2,10025,True,47.0
+20261118,89,AE-RPA combined,3,10462,True,3.0
+20261118,89,AE-RPA combined,4,11082,False,
+20261118,89,AE-RPA combined,5,11459,True,1.0
+20261118,89,AE-RPA combined,6,11905,True,59.0
+20261118,89,Drift-refresh-only,1,9722,True,14.0
+20261118,89,Drift-refresh-only,2,10025,True,47.0
+20261118,89,Drift-refresh-only,3,10462,True,3.0
+20261118,89,Drift-refresh-only,4,11082,False,
+20261118,89,Drift-refresh-only,5,11459,True,1.0
+20261118,89,Drift-refresh-only,6,11905,True,59.0
+20261118,101,AE-RPA combined,1,9722,True,14.0
+20261118,101,AE-RPA combined,2,10025,True,47.0
+20261118,101,AE-RPA combined,3,10462,True,2.0
+20261118,101,AE-RPA combined,4,11082,True,84.0
+20261118,101,AE-RPA combined,5,11459,True,122.0
+20261118,101,AE-RPA combined,6,11905,True,12.0
+20261118,101,Drift-refresh-only,1,9722,True,14.0
+20261118,101,Drift-refresh-only,2,10025,True,47.0
+20261118,101,Drift-refresh-only,3,10462,True,2.0
+20261118,101,Drift-refresh-only,4,11082,True,84.0
+20261118,101,Drift-refresh-only,5,11459,True,122.0
+20261118,101,Drift-refresh-only,6,11905,True,12.0
+20261118,202,AE-RPA combined,1,9722,True,14.0
+20261118,202,AE-RPA combined,2,10025,True,47.0
+20261118,202,AE-RPA combined,3,10462,True,3.0
+20261118,202,AE-RPA combined,4,11082,True,55.0
+20261118,202,AE-RPA combined,5,11459,True,1.0
+20261118,202,AE-RPA combined,6,11905,True,59.0
+20261118,202,Drift-refresh-only,1,9722,True,14.0
+20261118,202,Drift-refresh-only,2,10025,True,47.0
+20261118,202,Drift-refresh-only,3,10462,True,3.0
+20261118,202,Drift-refresh-only,4,11082,True,55.0
+20261118,202,Drift-refresh-only,5,11459,True,1.0
+20261118,202,Drift-refresh-only,6,11905,True,59.0
+20261118,303,AE-RPA combined,1,9722,True,14.0
+20261118,303,AE-RPA combined,2,10025,True,47.0
+20261118,303,AE-RPA combined,3,10462,True,107.0
+20261118,303,AE-RPA combined,4,11082,True,0.0
+20261118,303,AE-RPA combined,5,11459,True,127.0
+20261118,303,AE-RPA combined,6,11905,True,19.0
+20261118,303,Drift-refresh-only,1,9722,True,14.0
+20261118,303,Drift-refresh-only,2,10025,True,47.0
+20261118,303,Drift-refresh-only,3,10462,True,107.0
+20261118,303,Drift-refresh-only,4,11082,True,0.0
+20261118,303,Drift-refresh-only,5,11459,True,127.0
+20261118,303,Drift-refresh-only,6,11905,True,23.0
+20261119,1,AE-RPA combined,1,9769,True,135.0
+20261119,1,AE-RPA combined,2,10454,False,
+20261119,1,AE-RPA combined,3,10737,True,0.0
+20261119,1,AE-RPA combined,4,10912,False,
+20261119,1,AE-RPA combined,5,11186,True,3.0
+20261119,1,AE-RPA combined,6,11568,False,
+20261119,1,Drift-refresh-only,1,9769,True,135.0
+20261119,1,Drift-refresh-only,2,10454,False,
+20261119,1,Drift-refresh-only,3,10737,True,0.0
+20261119,1,Drift-refresh-only,4,10912,False,
+20261119,1,Drift-refresh-only,5,11186,True,3.0
+20261119,1,Drift-refresh-only,6,11568,False,
+20261119,2,AE-RPA combined,1,9769,True,138.0
+20261119,2,AE-RPA combined,2,10454,False,
+20261119,2,AE-RPA combined,3,10737,True,0.0
+20261119,2,AE-RPA combined,4,10912,False,
+20261119,2,AE-RPA combined,5,11186,True,3.0
+20261119,2,AE-RPA combined,6,11568,False,
+20261119,2,Drift-refresh-only,1,9769,True,138.0
+20261119,2,Drift-refresh-only,2,10454,False,
+20261119,2,Drift-refresh-only,3,10737,True,0.0
+20261119,2,Drift-refresh-only,4,10912,False,
+20261119,2,Drift-refresh-only,5,11186,True,3.0
+20261119,2,Drift-refresh-only,6,11568,False,
+20261119,3,AE-RPA combined,1,9769,True,146.0
+20261119,3,AE-RPA combined,2,10454,False,
+20261119,3,AE-RPA combined,3,10737,True,0.0
+20261119,3,AE-RPA combined,4,10912,False,
+20261119,3,AE-RPA combined,5,11186,True,2.0
+20261119,3,AE-RPA combined,6,11568,False,
+20261119,3,Drift-refresh-only,1,9769,True,146.0
+20261119,3,Drift-refresh-only,2,10454,False,
+20261119,3,Drift-refresh-only,3,10737,True,0.0
+20261119,3,Drift-refresh-only,4,10912,False,
+20261119,3,Drift-refresh-only,5,11186,True,2.0
+20261119,3,Drift-refresh-only,6,11568,False,
+20261119,4,AE-RPA combined,1,9769,True,146.0
+20261119,4,AE-RPA combined,2,10454,True,141.0
+20261119,4,AE-RPA combined,3,10737,True,26.0
+20261119,4,AE-RPA combined,4,10912,True,19.0
+20261119,4,AE-RPA combined,5,11186,True,4.0
+20261119,4,AE-RPA combined,6,11568,False,
+20261119,4,Drift-refresh-only,1,9769,True,146.0
+20261119,4,Drift-refresh-only,2,10454,True,141.0
+20261119,4,Drift-refresh-only,3,10737,True,26.0
+20261119,4,Drift-refresh-only,4,10912,True,19.0
+20261119,4,Drift-refresh-only,5,11186,True,4.0
+20261119,4,Drift-refresh-only,6,11568,False,
+20261119,5,AE-RPA combined,1,9769,True,162.0
+20261119,5,AE-RPA combined,2,10454,False,
+20261119,5,AE-RPA combined,3,10737,True,0.0
+20261119,5,AE-RPA combined,4,10912,False,
+20261119,5,AE-RPA combined,5,11186,True,4.0
+20261119,5,AE-RPA combined,6,11568,False,
+20261119,5,Drift-refresh-only,1,9769,True,162.0
+20261119,5,Drift-refresh-only,2,10454,False,
+20261119,5,Drift-refresh-only,3,10737,True,0.0
+20261119,5,Drift-refresh-only,4,10912,False,
+20261119,5,Drift-refresh-only,5,11186,True,4.0
+20261119,5,Drift-refresh-only,6,11568,False,
+20261119,6,AE-RPA combined,1,9769,True,139.0
+20261119,6,AE-RPA combined,2,10454,False,
+20261119,6,AE-RPA combined,3,10737,True,0.0
+20261119,6,AE-RPA combined,4,10912,False,
+20261119,6,AE-RPA combined,5,11186,True,3.0
+20261119,6,AE-RPA combined,6,11568,True,136.0
+20261119,6,Drift-refresh-only,1,9769,True,139.0
+20261119,6,Drift-refresh-only,2,10454,False,
+20261119,6,Drift-refresh-only,3,10737,True,0.0
+20261119,6,Drift-refresh-only,4,10912,False,
+20261119,6,Drift-refresh-only,5,11186,True,3.0
+20261119,6,Drift-refresh-only,6,11568,True,136.0
+20261119,7,AE-RPA combined,1,9769,True,136.0
+20261119,7,AE-RPA combined,2,10454,False,
+20261119,7,AE-RPA combined,3,10737,True,0.0
+20261119,7,AE-RPA combined,4,10912,False,
+20261119,7,AE-RPA combined,5,11186,True,4.0
+20261119,7,AE-RPA combined,6,11568,False,
+20261119,7,Drift-refresh-only,1,9769,True,136.0
+20261119,7,Drift-refresh-only,2,10454,False,
+20261119,7,Drift-refresh-only,3,10737,True,0.0
+20261119,7,Drift-refresh-only,4,10912,False,
+20261119,7,Drift-refresh-only,5,11186,True,4.0
+20261119,7,Drift-refresh-only,6,11568,False,
+20261119,8,AE-RPA combined,1,9769,True,146.0
+20261119,8,AE-RPA combined,2,10454,False,
+20261119,8,AE-RPA combined,3,10737,True,0.0
+20261119,8,AE-RPA combined,4,10912,False,
+20261119,8,AE-RPA combined,5,11186,True,157.0
+20261119,8,AE-RPA combined,6,11568,True,112.0
+20261119,8,Drift-refresh-only,1,9769,True,146.0
+20261119,8,Drift-refresh-only,2,10454,False,
+20261119,8,Drift-refresh-only,3,10737,True,0.0
+20261119,8,Drift-refresh-only,4,10912,False,
+20261119,8,Drift-refresh-only,5,11186,True,157.0
+20261119,8,Drift-refresh-only,6,11568,True,112.0
+20261119,9,AE-RPA combined,1,9769,True,139.0
+20261119,9,AE-RPA combined,2,10454,False,
+20261119,9,AE-RPA combined,3,10737,True,0.0
+20261119,9,AE-RPA combined,4,10912,False,
+20261119,9,AE-RPA combined,5,11186,True,4.0
+20261119,9,AE-RPA combined,6,11568,False,
+20261119,9,Drift-refresh-only,1,9769,True,139.0
+20261119,9,Drift-refresh-only,2,10454,False,
+20261119,9,Drift-refresh-only,3,10737,True,0.0
+20261119,9,Drift-refresh-only,4,10912,False,
+20261119,9,Drift-refresh-only,5,11186,True,4.0
+20261119,9,Drift-refresh-only,6,11568,False,
+20261119,10,AE-RPA combined,1,9769,True,141.0
+20261119,10,AE-RPA combined,2,10454,False,
+20261119,10,AE-RPA combined,3,10737,True,0.0
+20261119,10,AE-RPA combined,4,10912,False,
+20261119,10,AE-RPA combined,5,11186,True,4.0
+20261119,10,AE-RPA combined,6,11568,False,
+20261119,10,Drift-refresh-only,1,9769,True,141.0
+20261119,10,Drift-refresh-only,2,10454,False,
+20261119,10,Drift-refresh-only,3,10737,True,0.0
+20261119,10,Drift-refresh-only,4,10912,False,
+20261119,10,Drift-refresh-only,5,11186,True,4.0
+20261119,10,Drift-refresh-only,6,11568,False,
+20261119,11,AE-RPA combined,1,9769,True,144.0
+20261119,11,AE-RPA combined,2,10454,False,
+20261119,11,AE-RPA combined,3,10737,True,0.0
+20261119,11,AE-RPA combined,4,10912,False,
+20261119,11,AE-RPA combined,5,11186,True,157.0
+20261119,11,AE-RPA combined,6,11568,True,111.0
+20261119,11,Drift-refresh-only,1,9769,True,144.0
+20261119,11,Drift-refresh-only,2,10454,False,
+20261119,11,Drift-refresh-only,3,10737,True,0.0
+20261119,11,Drift-refresh-only,4,10912,False,
+20261119,11,Drift-refresh-only,5,11186,True,157.0
+20261119,11,Drift-refresh-only,6,11568,True,111.0
+20261119,12,AE-RPA combined,1,9769,True,144.0
+20261119,12,AE-RPA combined,2,10454,False,
+20261119,12,AE-RPA combined,3,10737,True,0.0
+20261119,12,AE-RPA combined,4,10912,False,
+20261119,12,AE-RPA combined,5,11186,True,4.0
+20261119,12,AE-RPA combined,6,11568,False,
+20261119,12,Drift-refresh-only,1,9769,True,144.0
+20261119,12,Drift-refresh-only,2,10454,False,
+20261119,12,Drift-refresh-only,3,10737,True,0.0
+20261119,12,Drift-refresh-only,4,10912,False,
+20261119,12,Drift-refresh-only,5,11186,True,4.0
+20261119,12,Drift-refresh-only,6,11568,False,
+20261119,13,AE-RPA combined,1,9769,True,152.0
+20261119,13,AE-RPA combined,2,10454,False,
+20261119,13,AE-RPA combined,3,10737,True,0.0
+20261119,13,AE-RPA combined,4,10912,False,
+20261119,13,AE-RPA combined,5,11186,True,83.0
+20261119,13,AE-RPA combined,6,11568,True,37.0
+20261119,13,Drift-refresh-only,1,9769,True,152.0
+20261119,13,Drift-refresh-only,2,10454,False,
+20261119,13,Drift-refresh-only,3,10737,True,0.0
+20261119,13,Drift-refresh-only,4,10912,False,
+20261119,13,Drift-refresh-only,5,11186,True,83.0
+20261119,13,Drift-refresh-only,6,11568,True,37.0
+20261119,29,AE-RPA combined,1,9769,True,138.0
+20261119,29,AE-RPA combined,2,10454,True,125.0
+20261119,29,AE-RPA combined,3,10737,True,10.0
+20261119,29,AE-RPA combined,4,10912,True,3.0
+20261119,29,AE-RPA combined,5,11186,True,3.0
+20261119,29,AE-RPA combined,6,11568,False,
+20261119,29,Drift-refresh-only,1,9769,True,138.0
+20261119,29,Drift-refresh-only,2,10454,True,125.0
+20261119,29,Drift-refresh-only,3,10737,True,10.0
+20261119,29,Drift-refresh-only,4,10912,True,3.0
+20261119,29,Drift-refresh-only,5,11186,True,3.0
+20261119,29,Drift-refresh-only,6,11568,False,
+20261119,42,AE-RPA combined,1,9769,True,136.0
+20261119,42,AE-RPA combined,2,10454,True,131.0
+20261119,42,AE-RPA combined,3,10737,True,16.0
+20261119,42,AE-RPA combined,4,10912,True,9.0
+20261119,42,AE-RPA combined,5,11186,True,161.0
+20261119,42,AE-RPA combined,6,11568,True,115.0
+20261119,42,Drift-refresh-only,1,9769,True,136.0
+20261119,42,Drift-refresh-only,2,10454,True,131.0
+20261119,42,Drift-refresh-only,3,10737,True,16.0
+20261119,42,Drift-refresh-only,4,10912,True,9.0
+20261119,42,Drift-refresh-only,5,11186,True,161.0
+20261119,42,Drift-refresh-only,6,11568,True,115.0
+20261119,61,AE-RPA combined,1,9769,True,166.0
+20261119,61,AE-RPA combined,2,10454,True,153.0
+20261119,61,AE-RPA combined,3,10737,True,38.0
+20261119,61,AE-RPA combined,4,10912,True,31.0
+20261119,61,AE-RPA combined,5,11186,True,9.0
+20261119,61,AE-RPA combined,6,11568,True,159.0
+20261119,61,Drift-refresh-only,1,9769,True,166.0
+20261119,61,Drift-refresh-only,2,10454,True,153.0
+20261119,61,Drift-refresh-only,3,10737,True,38.0
+20261119,61,Drift-refresh-only,4,10912,True,31.0
+20261119,61,Drift-refresh-only,5,11186,True,9.0
+20261119,61,Drift-refresh-only,6,11568,True,159.0
+20261119,89,AE-RPA combined,1,9769,True,137.0
+20261119,89,AE-RPA combined,2,10454,False,
+20261119,89,AE-RPA combined,3,10737,True,0.0
+20261119,89,AE-RPA combined,4,10912,False,
+20261119,89,AE-RPA combined,5,11186,True,4.0
+20261119,89,AE-RPA combined,6,11568,False,
+20261119,89,Drift-refresh-only,1,9769,True,137.0
+20261119,89,Drift-refresh-only,2,10454,False,
+20261119,89,Drift-refresh-only,3,10737,True,0.0
+20261119,89,Drift-refresh-only,4,10912,False,
+20261119,89,Drift-refresh-only,5,11186,True,4.0
+20261119,89,Drift-refresh-only,6,11568,False,
+20261119,101,AE-RPA combined,1,9769,True,146.0
+20261119,101,AE-RPA combined,2,10454,False,
+20261119,101,AE-RPA combined,3,10737,True,0.0
+20261119,101,AE-RPA combined,4,10912,False,
+20261119,101,AE-RPA combined,5,11186,True,4.0
+20261119,101,AE-RPA combined,6,11568,False,
+20261119,101,Drift-refresh-only,1,9769,True,146.0
+20261119,101,Drift-refresh-only,2,10454,False,
+20261119,101,Drift-refresh-only,3,10737,True,0.0
+20261119,101,Drift-refresh-only,4,10912,False,
+20261119,101,Drift-refresh-only,5,11186,True,4.0
+20261119,101,Drift-refresh-only,6,11568,False,
+20261119,202,AE-RPA combined,1,9769,True,146.0
+20261119,202,AE-RPA combined,2,10454,True,10.0
+20261119,202,AE-RPA combined,3,10737,True,110.0
+20261119,202,AE-RPA combined,4,10912,True,119.0
+20261119,202,AE-RPA combined,5,11186,True,13.0
+20261119,202,AE-RPA combined,6,11568,True,143.0
+20261119,202,Drift-refresh-only,1,9769,True,146.0
+20261119,202,Drift-refresh-only,2,10454,True,10.0
+20261119,202,Drift-refresh-only,3,10737,True,105.0
+20261119,202,Drift-refresh-only,4,10912,True,99.0
+20261119,202,Drift-refresh-only,5,11186,True,161.0
+20261119,202,Drift-refresh-only,6,11568,True,115.0
+20261119,303,AE-RPA combined,1,9769,True,138.0
+20261119,303,AE-RPA combined,2,10454,True,125.0
+20261119,303,AE-RPA combined,3,10737,True,10.0
+20261119,303,AE-RPA combined,4,10912,True,3.0
+20261119,303,AE-RPA combined,5,11186,True,3.0
+20261119,303,AE-RPA combined,6,11568,True,125.0
+20261119,303,Drift-refresh-only,1,9769,True,138.0
+20261119,303,Drift-refresh-only,2,10454,True,125.0
+20261119,303,Drift-refresh-only,3,10737,True,10.0
+20261119,303,Drift-refresh-only,4,10912,True,3.0
+20261119,303,Drift-refresh-only,5,11186,True,3.0
+20261119,303,Drift-refresh-only,6,11568,True,125.0
+20261120,1,AE-RPA combined,1,9929,True,156.0
+20261120,1,AE-RPA combined,2,10274,False,
+20261120,1,AE-RPA combined,3,11282,True,54.0
+20261120,1,Drift-refresh-only,1,9929,True,156.0
+20261120,1,Drift-refresh-only,2,10274,False,
+20261120,1,Drift-refresh-only,3,11282,True,54.0
+20261120,2,AE-RPA combined,1,9929,True,156.0
+20261120,2,AE-RPA combined,2,10274,False,
+20261120,2,AE-RPA combined,3,11282,True,42.0
+20261120,2,Drift-refresh-only,1,9929,True,156.0
+20261120,2,Drift-refresh-only,2,10274,False,
+20261120,2,Drift-refresh-only,3,11282,True,42.0
+20261120,3,AE-RPA combined,1,9929,True,154.0
+20261120,3,AE-RPA combined,2,10274,False,
+20261120,3,AE-RPA combined,3,11282,True,39.0
+20261120,3,Drift-refresh-only,1,9929,True,154.0
+20261120,3,Drift-refresh-only,2,10274,False,
+20261120,3,Drift-refresh-only,3,11282,True,39.0
+20261120,4,AE-RPA combined,1,9929,True,156.0
+20261120,4,AE-RPA combined,2,10274,False,
+20261120,4,AE-RPA combined,3,11282,True,73.0
+20261120,4,Drift-refresh-only,1,9929,True,156.0
+20261120,4,Drift-refresh-only,2,10274,False,
+20261120,4,Drift-refresh-only,3,11282,True,73.0
+20261120,5,AE-RPA combined,1,9929,True,2.0
+20261120,5,AE-RPA combined,2,10274,False,
+20261120,5,AE-RPA combined,3,11282,True,45.0
+20261120,5,Drift-refresh-only,1,9929,True,2.0
+20261120,5,Drift-refresh-only,2,10274,False,
+20261120,5,Drift-refresh-only,3,11282,True,45.0
+20261120,6,AE-RPA combined,1,9929,True,149.0
+20261120,6,AE-RPA combined,2,10274,False,
+20261120,6,AE-RPA combined,3,11282,True,139.0
+20261120,6,Drift-refresh-only,1,9929,True,149.0
+20261120,6,Drift-refresh-only,2,10274,False,
+20261120,6,Drift-refresh-only,3,11282,True,139.0
+20261120,7,AE-RPA combined,1,9929,True,3.0
+20261120,7,AE-RPA combined,2,10274,False,
+20261120,7,AE-RPA combined,3,11282,True,35.0
+20261120,7,Drift-refresh-only,1,9929,True,3.0
+20261120,7,Drift-refresh-only,2,10274,False,
+20261120,7,Drift-refresh-only,3,11282,True,35.0
+20261120,8,AE-RPA combined,1,9929,True,154.0
+20261120,8,AE-RPA combined,2,10274,False,
+20261120,8,AE-RPA combined,3,11282,True,84.0
+20261120,8,Drift-refresh-only,1,9929,True,154.0
+20261120,8,Drift-refresh-only,2,10274,False,
+20261120,8,Drift-refresh-only,3,11282,True,84.0
+20261120,9,AE-RPA combined,1,9929,True,150.0
+20261120,9,AE-RPA combined,2,10274,False,
+20261120,9,AE-RPA combined,3,11282,True,88.0
+20261120,9,Drift-refresh-only,1,9929,True,150.0
+20261120,9,Drift-refresh-only,2,10274,False,
+20261120,9,Drift-refresh-only,3,11282,True,88.0
+20261120,10,AE-RPA combined,1,9929,True,156.0
+20261120,10,AE-RPA combined,2,10274,False,
+20261120,10,AE-RPA combined,3,11282,True,54.0
+20261120,10,Drift-refresh-only,1,9929,True,156.0
+20261120,10,Drift-refresh-only,2,10274,False,
+20261120,10,Drift-refresh-only,3,11282,True,54.0
+20261120,11,AE-RPA combined,1,9929,True,152.0
+20261120,11,AE-RPA combined,2,10274,False,
+20261120,11,AE-RPA combined,3,11282,True,85.0
+20261120,11,Drift-refresh-only,1,9929,True,152.0
+20261120,11,Drift-refresh-only,2,10274,False,
+20261120,11,Drift-refresh-only,3,11282,True,85.0
+20261120,12,AE-RPA combined,1,9929,True,156.0
+20261120,12,AE-RPA combined,2,10274,False,
+20261120,12,AE-RPA combined,3,11282,True,153.0
+20261120,12,Drift-refresh-only,1,9929,True,156.0
+20261120,12,Drift-refresh-only,2,10274,False,
+20261120,12,Drift-refresh-only,3,11282,True,153.0
+20261120,13,AE-RPA combined,1,9929,True,160.0
+20261120,13,AE-RPA combined,2,10274,False,
+20261120,13,AE-RPA combined,3,11282,True,87.0
+20261120,13,Drift-refresh-only,1,9929,True,160.0
+20261120,13,Drift-refresh-only,2,10274,False,
+20261120,13,Drift-refresh-only,3,11282,True,85.0
+20261120,29,AE-RPA combined,1,9929,True,156.0
+20261120,29,AE-RPA combined,2,10274,False,
+20261120,29,AE-RPA combined,3,11282,True,54.0
+20261120,29,Drift-refresh-only,1,9929,True,156.0
+20261120,29,Drift-refresh-only,2,10274,False,
+20261120,29,Drift-refresh-only,3,11282,True,54.0
+20261120,42,AE-RPA combined,1,9929,True,144.0
+20261120,42,AE-RPA combined,2,10274,False,
+20261120,42,AE-RPA combined,3,11282,True,97.0
+20261120,42,Drift-refresh-only,1,9929,True,144.0
+20261120,42,Drift-refresh-only,2,10274,False,
+20261120,42,Drift-refresh-only,3,11282,True,97.0
+20261120,61,AE-RPA combined,1,9929,True,6.0
+20261120,61,AE-RPA combined,2,10274,False,
+20261120,61,AE-RPA combined,3,11282,True,89.0
+20261120,61,Drift-refresh-only,1,9929,True,6.0
+20261120,61,Drift-refresh-only,2,10274,False,
+20261120,61,Drift-refresh-only,3,11282,True,89.0
+20261120,89,AE-RPA combined,1,9929,True,145.0
+20261120,89,AE-RPA combined,2,10274,False,
+20261120,89,AE-RPA combined,3,11282,True,67.0
+20261120,89,Drift-refresh-only,1,9929,True,145.0
+20261120,89,Drift-refresh-only,2,10274,False,
+20261120,89,Drift-refresh-only,3,11282,True,67.0
+20261120,101,AE-RPA combined,1,9929,True,156.0
+20261120,101,AE-RPA combined,2,10274,False,
+20261120,101,AE-RPA combined,3,11282,True,0.0
+20261120,101,Drift-refresh-only,1,9929,True,156.0
+20261120,101,Drift-refresh-only,2,10274,False,
+20261120,101,Drift-refresh-only,3,11282,True,0.0
+20261120,202,AE-RPA combined,1,9929,True,156.0
+20261120,202,AE-RPA combined,2,10274,False,
+20261120,202,AE-RPA combined,3,11282,True,89.0
+20261120,202,Drift-refresh-only,1,9929,True,156.0
+20261120,202,Drift-refresh-only,2,10274,False,
+20261120,202,Drift-refresh-only,3,11282,True,89.0
+20261120,303,AE-RPA combined,1,9929,True,157.0
+20261120,303,AE-RPA combined,2,10274,False,
+20261120,303,AE-RPA combined,3,11282,True,54.0
+20261120,303,Drift-refresh-only,1,9929,True,157.0
+20261120,303,Drift-refresh-only,2,10274,False,
+20261120,303,Drift-refresh-only,3,11282,True,54.0
+20261121,1,AE-RPA combined,1,9810,True,94.0
+20261121,1,AE-RPA combined,2,10453,False,
+20261121,1,AE-RPA combined,3,11007,True,27.0
+20261121,1,AE-RPA combined,4,11736,False,
+20261121,1,Drift-refresh-only,1,9810,True,94.0
+20261121,1,Drift-refresh-only,2,10453,False,
+20261121,1,Drift-refresh-only,3,11007,True,27.0
+20261121,1,Drift-refresh-only,4,11736,False,
+20261121,2,AE-RPA combined,1,9810,True,97.0
+20261121,2,AE-RPA combined,2,10453,False,
+20261121,2,AE-RPA combined,3,11007,True,21.0
+20261121,2,AE-RPA combined,4,11736,False,
+20261121,2,Drift-refresh-only,1,9810,True,97.0
+20261121,2,Drift-refresh-only,2,10453,False,
+20261121,2,Drift-refresh-only,3,11007,True,21.0
+20261121,2,Drift-refresh-only,4,11736,False,
+20261121,3,AE-RPA combined,1,9810,True,105.0
+20261121,3,AE-RPA combined,2,10453,False,
+20261121,3,AE-RPA combined,3,11007,True,21.0
+20261121,3,AE-RPA combined,4,11736,False,
+20261121,3,Drift-refresh-only,1,9810,True,105.0
+20261121,3,Drift-refresh-only,2,10453,False,
+20261121,3,Drift-refresh-only,3,11007,True,21.0
+20261121,3,Drift-refresh-only,4,11736,False,
+20261121,4,AE-RPA combined,1,9810,True,105.0
+20261121,4,AE-RPA combined,2,10453,True,142.0
+20261121,4,AE-RPA combined,3,11007,True,25.0
+20261121,4,AE-RPA combined,4,11736,False,
+20261121,4,Drift-refresh-only,1,9810,True,105.0
+20261121,4,Drift-refresh-only,2,10453,True,147.0
+20261121,4,Drift-refresh-only,3,11007,True,25.0
+20261121,4,Drift-refresh-only,4,11736,False,
+20261121,5,AE-RPA combined,1,9810,True,121.0
+20261121,5,AE-RPA combined,2,10453,False,
+20261121,5,AE-RPA combined,3,11007,True,21.0
+20261121,5,AE-RPA combined,4,11736,False,
+20261121,5,Drift-refresh-only,1,9810,True,121.0
+20261121,5,Drift-refresh-only,2,10453,False,
+20261121,5,Drift-refresh-only,3,11007,True,21.0
+20261121,5,Drift-refresh-only,4,11736,True,132.0
+20261121,6,AE-RPA combined,1,9810,True,98.0
+20261121,6,AE-RPA combined,2,10453,False,
+20261121,6,AE-RPA combined,3,11007,True,17.0
+20261121,6,AE-RPA combined,4,11736,True,128.0
+20261121,6,Drift-refresh-only,1,9810,True,98.0
+20261121,6,Drift-refresh-only,2,10453,False,
+20261121,6,Drift-refresh-only,3,11007,True,17.0
+20261121,6,Drift-refresh-only,4,11736,True,128.0
+20261121,7,AE-RPA combined,1,9810,True,95.0
+20261121,7,AE-RPA combined,2,10453,False,
+20261121,7,AE-RPA combined,3,11007,True,1.0
+20261121,7,AE-RPA combined,4,11736,False,
+20261121,7,Drift-refresh-only,1,9810,True,95.0
+20261121,7,Drift-refresh-only,2,10453,False,
+20261121,7,Drift-refresh-only,3,11007,True,1.0
+20261121,7,Drift-refresh-only,4,11736,False,
+20261121,8,AE-RPA combined,1,9810,True,105.0
+20261121,8,AE-RPA combined,2,10453,False,
+20261121,8,AE-RPA combined,3,11007,True,21.0
+20261121,8,AE-RPA combined,4,11736,False,
+20261121,8,Drift-refresh-only,1,9810,True,105.0
+20261121,8,Drift-refresh-only,2,10453,False,
+20261121,8,Drift-refresh-only,3,11007,True,21.0
+20261121,8,Drift-refresh-only,4,11736,False,
+20261121,9,AE-RPA combined,1,9810,True,98.0
+20261121,9,AE-RPA combined,2,10453,False,
+20261121,9,AE-RPA combined,3,11007,True,22.0
+20261121,9,AE-RPA combined,4,11736,False,
+20261121,9,Drift-refresh-only,1,9810,True,98.0
+20261121,9,Drift-refresh-only,2,10453,False,
+20261121,9,Drift-refresh-only,3,11007,True,22.0
+20261121,9,Drift-refresh-only,4,11736,False,
+20261121,10,AE-RPA combined,1,9810,True,100.0
+20261121,10,AE-RPA combined,2,10453,False,
+20261121,10,AE-RPA combined,3,11007,True,1.0
+20261121,10,AE-RPA combined,4,11736,False,
+20261121,10,Drift-refresh-only,1,9810,True,100.0
+20261121,10,Drift-refresh-only,2,10453,False,
+20261121,10,Drift-refresh-only,3,11007,True,1.0
+20261121,10,Drift-refresh-only,4,11736,True,112.0
+20261121,11,AE-RPA combined,1,9810,True,103.0
+20261121,11,AE-RPA combined,2,10453,False,
+20261121,11,AE-RPA combined,3,11007,True,1.0
+20261121,11,AE-RPA combined,4,11736,True,126.0
+20261121,11,Drift-refresh-only,1,9810,True,103.0
+20261121,11,Drift-refresh-only,2,10453,False,
+20261121,11,Drift-refresh-only,3,11007,True,1.0
+20261121,11,Drift-refresh-only,4,11736,True,126.0
+20261121,12,AE-RPA combined,1,9810,True,103.0
+20261121,12,AE-RPA combined,2,10453,False,
+20261121,12,AE-RPA combined,3,11007,True,1.0
+20261121,12,AE-RPA combined,4,11736,False,
+20261121,12,Drift-refresh-only,1,9810,True,103.0
+20261121,12,Drift-refresh-only,2,10453,False,
+20261121,12,Drift-refresh-only,3,11007,True,1.0
+20261121,12,Drift-refresh-only,4,11736,False,
+20261121,13,AE-RPA combined,1,9810,True,111.0
+20261121,13,AE-RPA combined,2,10453,False,
+20261121,13,AE-RPA combined,3,11007,True,21.0
+20261121,13,AE-RPA combined,4,11736,False,
+20261121,13,Drift-refresh-only,1,9810,True,111.0
+20261121,13,Drift-refresh-only,2,10453,False,
+20261121,13,Drift-refresh-only,3,11007,True,21.0
+20261121,13,Drift-refresh-only,4,11736,False,
+20261121,29,AE-RPA combined,1,9810,True,97.0
+20261121,29,AE-RPA combined,2,10453,False,
+20261121,29,AE-RPA combined,3,11007,True,20.0
+20261121,29,AE-RPA combined,4,11736,False,
+20261121,29,Drift-refresh-only,1,9810,True,97.0
+20261121,29,Drift-refresh-only,2,10453,False,
+20261121,29,Drift-refresh-only,3,11007,True,20.0
+20261121,29,Drift-refresh-only,4,11736,False,
+20261121,42,AE-RPA combined,1,9810,True,95.0
+20261121,42,AE-RPA combined,2,10453,True,124.0
+20261121,42,AE-RPA combined,3,11007,True,22.0
+20261121,42,AE-RPA combined,4,11736,True,133.0
+20261121,42,Drift-refresh-only,1,9810,True,95.0
+20261121,42,Drift-refresh-only,2,10453,True,124.0
+20261121,42,Drift-refresh-only,3,11007,True,22.0
+20261121,42,Drift-refresh-only,4,11736,True,133.0
+20261121,61,AE-RPA combined,1,9810,True,125.0
+20261121,61,AE-RPA combined,2,10453,True,154.0
+20261121,61,AE-RPA combined,3,11007,True,1.0
+20261121,61,AE-RPA combined,4,11736,False,
+20261121,61,Drift-refresh-only,1,9810,True,125.0
+20261121,61,Drift-refresh-only,2,10453,True,154.0
+20261121,61,Drift-refresh-only,3,11007,True,1.0
+20261121,61,Drift-refresh-only,4,11736,False,
+20261121,89,AE-RPA combined,1,9810,True,96.0
+20261121,89,AE-RPA combined,2,10453,False,
+20261121,89,AE-RPA combined,3,11007,True,1.0
+20261121,89,AE-RPA combined,4,11736,False,
+20261121,89,Drift-refresh-only,1,9810,True,96.0
+20261121,89,Drift-refresh-only,2,10453,False,
+20261121,89,Drift-refresh-only,3,11007,True,1.0
+20261121,89,Drift-refresh-only,4,11736,False,
+20261121,101,AE-RPA combined,1,9810,True,105.0
+20261121,101,AE-RPA combined,2,10453,False,
+20261121,101,AE-RPA combined,3,11007,True,1.0
+20261121,101,AE-RPA combined,4,11736,True,115.0
+20261121,101,Drift-refresh-only,1,9810,True,105.0
+20261121,101,Drift-refresh-only,2,10453,False,
+20261121,101,Drift-refresh-only,3,11007,True,1.0
+20261121,101,Drift-refresh-only,4,11736,True,115.0
+20261121,202,AE-RPA combined,1,9810,True,105.0
+20261121,202,AE-RPA combined,2,10453,True,11.0
+20261121,202,AE-RPA combined,3,11007,True,10.0
+20261121,202,AE-RPA combined,4,11736,True,121.0
+20261121,202,Drift-refresh-only,1,9810,True,105.0
+20261121,202,Drift-refresh-only,2,10453,True,11.0
+20261121,202,Drift-refresh-only,3,11007,True,10.0
+20261121,202,Drift-refresh-only,4,11736,True,121.0
+20261121,303,AE-RPA combined,1,9810,True,97.0
+20261121,303,AE-RPA combined,2,10453,True,126.0
+20261121,303,AE-RPA combined,3,11007,True,1.0
+20261121,303,AE-RPA combined,4,11736,True,112.0
+20261121,303,Drift-refresh-only,1,9810,True,97.0
+20261121,303,Drift-refresh-only,2,10453,True,126.0
+20261121,303,Drift-refresh-only,3,11007,True,1.0
+20261121,303,Drift-refresh-only,4,11736,True,112.0

@@ -1,0 +1,7 @@
+dataset,comparison,n_pairs,mean_rmse_difference,paired_t_statistic,paired_p_value_two_sided
+ControlledDrift,AE-RPA combined minus Local-update-only,20,-1.8307007573348245e-05,-0.1329799818296315,0.8956075115743839
+ControlledDrift,AE-RPA combined minus Periodic-refresh-only,20,6.734463133069024e-05,0.48265012489675974,0.6348582466883923
+ControlledDrift,AE-RPA combined minus Drift-refresh-only,20,-0.0008468350565597027,-1.934789323148471,0.06804623343588154
+ETTSwitch,AE-RPA combined minus Local-update-only,20,0.002169420583681614,5.049282471652285,7.12232628586602e-05
+ETTSwitch,AE-RPA combined minus Periodic-refresh-only,20,0.0017142625759769992,4.694692930996088,0.00015780102030673812
+ETTSwitch,AE-RPA combined minus Drift-refresh-only,20,-0.006132194749994202,-4.644642093886099,0.00017668946516471683

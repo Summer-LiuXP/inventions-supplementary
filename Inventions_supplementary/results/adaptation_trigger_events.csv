@@ -1,0 +1,395 @@
+dataset,seed,model,kind,test_step,issue_row,forecast_target_row
+ETTSwitch,1,AE-RPA combined,PH,184,12968,12992
+ETTSwitch,1,AE-RPA combined,PH,352,13136,13160
+ETTSwitch,1,AE-RPA combined,PH,520,13304,13328
+ETTSwitch,1,AE-RPA combined,PH,689,13473,13497
+ETTSwitch,1,AE-RPA combined,PH,857,13641,13665
+ETTSwitch,1,AE-RPA combined,PH,1029,13813,13837
+ETTSwitch,1,AE-RPA combined,PH,1197,13981,14005
+ETTSwitch,1,AE-RPA combined,PH,1367,14151,14175
+ETTSwitch,1,AE-RPA combined,PH,1535,14319,14343
+ETTSwitch,1,AE-RPA combined,PH,1703,14487,14511
+ETTSwitch,1,AE-RPA combined,PH,1946,14730,14754
+ETTSwitch,1,AE-RPA combined,PH,2114,14898,14922
+ETTSwitch,1,AE-RPA combined,PH,2282,15066,15090
+ETTSwitch,1,AE-RPA combined,PH,2525,15309,15333
+ETTSwitch,1,AE-RPA combined,PH,2693,15477,15501
+ETTSwitch,1,AE-RPA combined,PH,2861,15645,15669
+ETTSwitch,1,AE-RPA combined,PH,3043,15827,15851
+ETTSwitch,1,AE-RPA combined,periodic,504,13288,13312
+ETTSwitch,1,AE-RPA combined,periodic,1008,13792,13816
+ETTSwitch,1,AE-RPA combined,periodic,1512,14296,14320
+ETTSwitch,1,AE-RPA combined,periodic,2016,14800,14824
+ETTSwitch,1,AE-RPA combined,periodic,2520,15304,15328
+ETTSwitch,1,AE-RPA combined,periodic,3024,15808,15832
+ETTSwitch,1,Periodic-refresh-only,periodic,504,13288,13312
+ETTSwitch,1,Periodic-refresh-only,periodic,1008,13792,13816
+ETTSwitch,1,Periodic-refresh-only,periodic,1512,14296,14320
+ETTSwitch,1,Periodic-refresh-only,periodic,2016,14800,14824
+ETTSwitch,1,Periodic-refresh-only,periodic,2520,15304,15328
+ETTSwitch,1,Periodic-refresh-only,periodic,3024,15808,15832
+ETTSwitch,1,Drift-refresh-only,PH,184,12968,12992
+ETTSwitch,1,Drift-refresh-only,PH,352,13136,13160
+ETTSwitch,1,Drift-refresh-only,PH,520,13304,13328
+ETTSwitch,1,Drift-refresh-only,PH,689,13473,13497
+ETTSwitch,1,Drift-refresh-only,PH,857,13641,13665
+ETTSwitch,1,Drift-refresh-only,PH,1029,13813,13837
+ETTSwitch,1,Drift-refresh-only,PH,1197,13981,14005
+ETTSwitch,1,Drift-refresh-only,PH,1367,14151,14175
+ETTSwitch,1,Drift-refresh-only,PH,1535,14319,14343
+ETTSwitch,1,Drift-refresh-only,PH,1703,14487,14511
+ETTSwitch,1,Drift-refresh-only,PH,1946,14730,14754
+ETTSwitch,1,Drift-refresh-only,PH,2114,14898,14922
+ETTSwitch,1,Drift-refresh-only,PH,2282,15066,15090
+ETTSwitch,1,Drift-refresh-only,PH,2525,15309,15333
+ETTSwitch,1,Drift-refresh-only,PH,2693,15477,15501
+ETTSwitch,1,Drift-refresh-only,PH,2861,15645,15669
+ETTSwitch,1,Drift-refresh-only,PH,3043,15827,15851
+ETTSwitch,42,AE-RPA combined,PH,186,12970,12994
+ETTSwitch,42,AE-RPA combined,PH,354,13138,13162
+ETTSwitch,42,AE-RPA combined,PH,522,13306,13330
+ETTSwitch,42,AE-RPA combined,PH,690,13474,13498
+ETTSwitch,42,AE-RPA combined,PH,858,13642,13666
+ETTSwitch,42,AE-RPA combined,PH,1029,13813,13837
+ETTSwitch,42,AE-RPA combined,PH,1197,13981,14005
+ETTSwitch,42,AE-RPA combined,PH,1372,14156,14180
+ETTSwitch,42,AE-RPA combined,PH,1540,14324,14348
+ETTSwitch,42,AE-RPA combined,PH,1708,14492,14516
+ETTSwitch,42,AE-RPA combined,PH,1894,14678,14702
+ETTSwitch,42,AE-RPA combined,PH,2062,14846,14870
+ETTSwitch,42,AE-RPA combined,PH,2230,15014,15038
+ETTSwitch,42,AE-RPA combined,PH,2398,15182,15206
+ETTSwitch,42,AE-RPA combined,PH,2566,15350,15374
+ETTSwitch,42,AE-RPA combined,PH,2734,15518,15542
+ETTSwitch,42,AE-RPA combined,PH,2902,15686,15710
+ETTSwitch,42,AE-RPA combined,PH,3070,15854,15878
+ETTSwitch,42,AE-RPA combined,periodic,504,13288,13312
+ETTSwitch,42,AE-RPA combined,periodic,1008,13792,13816
+ETTSwitch,42,AE-RPA combined,periodic,1512,14296,14320
+ETTSwitch,42,AE-RPA combined,periodic,2016,14800,14824
+ETTSwitch,42,AE-RPA combined,periodic,2520,15304,15328
+ETTSwitch,42,AE-RPA combined,periodic,3024,15808,15832
+ETTSwitch,42,Periodic-refresh-only,periodic,504,13288,13312
+ETTSwitch,42,Periodic-refresh-only,periodic,1008,13792,13816
+ETTSwitch,42,Periodic-refresh-only,periodic,1512,14296,14320
+ETTSwitch,42,Periodic-refresh-only,periodic,2016,14800,14824
+ETTSwitch,42,Periodic-refresh-only,periodic,2520,15304,15328
+ETTSwitch,42,Periodic-refresh-only,periodic,3024,15808,15832
+ETTSwitch,42,Drift-refresh-only,PH,186,12970,12994
+ETTSwitch,42,Drift-refresh-only,PH,354,13138,13162
+ETTSwitch,42,Drift-refresh-only,PH,522,13306,13330
+ETTSwitch,42,Drift-refresh-only,PH,690,13474,13498
+ETTSwitch,42,Drift-refresh-only,PH,858,13642,13666
+ETTSwitch,42,Drift-refresh-only,PH,1029,13813,13837
+ETTSwitch,42,Drift-refresh-only,PH,1197,13981,14005
+ETTSwitch,42,Drift-refresh-only,PH,1372,14156,14180
+ETTSwitch,42,Drift-refresh-only,PH,1540,14324,14348
+ETTSwitch,42,Drift-refresh-only,PH,1708,14492,14516
+ETTSwitch,42,Drift-refresh-only,PH,1894,14678,14702
+ETTSwitch,42,Drift-refresh-only,PH,2062,14846,14870
+ETTSwitch,42,Drift-refresh-only,PH,2230,15014,15038
+ETTSwitch,42,Drift-refresh-only,PH,2398,15182,15206
+ETTSwitch,42,Drift-refresh-only,PH,2566,15350,15374
+ETTSwitch,42,Drift-refresh-only,PH,2734,15518,15542
+ETTSwitch,42,Drift-refresh-only,PH,2902,15686,15710
+ETTSwitch,42,Drift-refresh-only,PH,3070,15854,15878
+ETTSwitch,89,AE-RPA combined,PH,186,12970,12994
+ETTSwitch,89,AE-RPA combined,PH,354,13138,13162
+ETTSwitch,89,AE-RPA combined,PH,522,13306,13330
+ETTSwitch,89,AE-RPA combined,PH,690,13474,13498
+ETTSwitch,89,AE-RPA combined,PH,858,13642,13666
+ETTSwitch,89,AE-RPA combined,PH,1026,13810,13834
+ETTSwitch,89,AE-RPA combined,PH,1196,13980,14004
+ETTSwitch,89,AE-RPA combined,PH,1368,14152,14176
+ETTSwitch,89,AE-RPA combined,PH,1536,14320,14344
+ETTSwitch,89,AE-RPA combined,PH,1704,14488,14512
+ETTSwitch,89,AE-RPA combined,PH,1892,14676,14700
+ETTSwitch,89,AE-RPA combined,PH,2060,14844,14868
+ETTSwitch,89,AE-RPA combined,PH,2228,15012,15036
+ETTSwitch,89,AE-RPA combined,PH,2396,15180,15204
+ETTSwitch,89,AE-RPA combined,PH,2564,15348,15372
+ETTSwitch,89,AE-RPA combined,PH,2732,15516,15540
+ETTSwitch,89,AE-RPA combined,PH,2900,15684,15708
+ETTSwitch,89,AE-RPA combined,PH,3068,15852,15876
+ETTSwitch,89,AE-RPA combined,periodic,504,13288,13312
+ETTSwitch,89,AE-RPA combined,periodic,1008,13792,13816
+ETTSwitch,89,AE-RPA combined,periodic,1512,14296,14320
+ETTSwitch,89,AE-RPA combined,periodic,2016,14800,14824
+ETTSwitch,89,AE-RPA combined,periodic,2520,15304,15328
+ETTSwitch,89,AE-RPA combined,periodic,3024,15808,15832
+ETTSwitch,89,Periodic-refresh-only,periodic,504,13288,13312
+ETTSwitch,89,Periodic-refresh-only,periodic,1008,13792,13816
+ETTSwitch,89,Periodic-refresh-only,periodic,1512,14296,14320
+ETTSwitch,89,Periodic-refresh-only,periodic,2016,14800,14824
+ETTSwitch,89,Periodic-refresh-only,periodic,2520,15304,15328
+ETTSwitch,89,Periodic-refresh-only,periodic,3024,15808,15832
+ETTSwitch,89,Drift-refresh-only,PH,186,12970,12994
+ETTSwitch,89,Drift-refresh-only,PH,354,13138,13162
+ETTSwitch,89,Drift-refresh-only,PH,522,13306,13330
+ETTSwitch,89,Drift-refresh-only,PH,690,13474,13498
+ETTSwitch,89,Drift-refresh-only,PH,858,13642,13666
+ETTSwitch,89,Drift-refresh-only,PH,1026,13810,13834
+ETTSwitch,89,Drift-refresh-only,PH,1196,13980,14004
+ETTSwitch,89,Drift-refresh-only,PH,1368,14152,14176
+ETTSwitch,89,Drift-refresh-only,PH,1536,14320,14344
+ETTSwitch,89,Drift-refresh-only,PH,1704,14488,14512
+ETTSwitch,89,Drift-refresh-only,PH,1892,14676,14700
+ETTSwitch,89,Drift-refresh-only,PH,2060,14844,14868
+ETTSwitch,89,Drift-refresh-only,PH,2228,15012,15036
+ETTSwitch,89,Drift-refresh-only,PH,2396,15180,15204
+ETTSwitch,89,Drift-refresh-only,PH,2564,15348,15372
+ETTSwitch,89,Drift-refresh-only,PH,2732,15516,15540
+ETTSwitch,89,Drift-refresh-only,PH,2900,15684,15708
+ETTSwitch,89,Drift-refresh-only,PH,3068,15852,15876
+ETTSwitch,202,AE-RPA combined,PH,185,12969,12993
+ETTSwitch,202,AE-RPA combined,PH,354,13138,13162
+ETTSwitch,202,AE-RPA combined,PH,522,13306,13330
+ETTSwitch,202,AE-RPA combined,PH,690,13474,13498
+ETTSwitch,202,AE-RPA combined,PH,956,13740,13764
+ETTSwitch,202,AE-RPA combined,PH,1196,13980,14004
+ETTSwitch,202,AE-RPA combined,PH,1365,14149,14173
+ETTSwitch,202,AE-RPA combined,PH,1533,14317,14341
+ETTSwitch,202,AE-RPA combined,PH,1701,14485,14509
+ETTSwitch,202,AE-RPA combined,PH,1940,14724,14748
+ETTSwitch,202,AE-RPA combined,PH,2110,14894,14918
+ETTSwitch,202,AE-RPA combined,PH,2278,15062,15086
+ETTSwitch,202,AE-RPA combined,PH,2509,15293,15317
+ETTSwitch,202,AE-RPA combined,PH,2677,15461,15485
+ETTSwitch,202,AE-RPA combined,PH,2845,15629,15653
+ETTSwitch,202,AE-RPA combined,PH,3013,15797,15821
+ETTSwitch,202,AE-RPA combined,PH,3181,15965,15989
+ETTSwitch,202,AE-RPA combined,periodic,504,13288,13312
+ETTSwitch,202,AE-RPA combined,periodic,1008,13792,13816
+ETTSwitch,202,AE-RPA combined,periodic,1512,14296,14320
+ETTSwitch,202,AE-RPA combined,periodic,2016,14800,14824
+ETTSwitch,202,AE-RPA combined,periodic,2520,15304,15328
+ETTSwitch,202,AE-RPA combined,periodic,3024,15808,15832
+ETTSwitch,202,Periodic-refresh-only,periodic,504,13288,13312
+ETTSwitch,202,Periodic-refresh-only,periodic,1008,13792,13816
+ETTSwitch,202,Periodic-refresh-only,periodic,1512,14296,14320
+ETTSwitch,202,Periodic-refresh-only,periodic,2016,14800,14824
+ETTSwitch,202,Periodic-refresh-only,periodic,2520,15304,15328
+ETTSwitch,202,Periodic-refresh-only,periodic,3024,15808,15832
+ETTSwitch,202,Drift-refresh-only,PH,185,12969,12993
+ETTSwitch,202,Drift-refresh-only,PH,354,13138,13162
+ETTSwitch,202,Drift-refresh-only,PH,522,13306,13330
+ETTSwitch,202,Drift-refresh-only,PH,690,13474,13498
+ETTSwitch,202,Drift-refresh-only,PH,955,13739,13763
+ETTSwitch,202,Drift-refresh-only,PH,1196,13980,14004
+ETTSwitch,202,Drift-refresh-only,PH,1365,14149,14173
+ETTSwitch,202,Drift-refresh-only,PH,1533,14317,14341
+ETTSwitch,202,Drift-refresh-only,PH,1701,14485,14509
+ETTSwitch,202,Drift-refresh-only,PH,1940,14724,14748
+ETTSwitch,202,Drift-refresh-only,PH,2110,14894,14918
+ETTSwitch,202,Drift-refresh-only,PH,2278,15062,15086
+ETTSwitch,202,Drift-refresh-only,PH,2509,15293,15317
+ETTSwitch,202,Drift-refresh-only,PH,2677,15461,15485
+ETTSwitch,202,Drift-refresh-only,PH,2845,15629,15653
+ETTSwitch,202,Drift-refresh-only,PH,3013,15797,15821
+ETTSwitch,202,Drift-refresh-only,PH,3181,15965,15989
+ETTSwitch,303,AE-RPA combined,PH,185,12969,12993
+ETTSwitch,303,AE-RPA combined,PH,353,13137,13161
+ETTSwitch,303,AE-RPA combined,PH,521,13305,13329
+ETTSwitch,303,AE-RPA combined,PH,689,13473,13497
+ETTSwitch,303,AE-RPA combined,PH,861,13645,13669
+ETTSwitch,303,AE-RPA combined,PH,1029,13813,13837
+ETTSwitch,303,AE-RPA combined,PH,1197,13981,14005
+ETTSwitch,303,AE-RPA combined,PH,1367,14151,14175
+ETTSwitch,303,AE-RPA combined,PH,1535,14319,14343
+ETTSwitch,303,AE-RPA combined,PH,1703,14487,14511
+ETTSwitch,303,AE-RPA combined,PH,1900,14684,14708
+ETTSwitch,303,AE-RPA combined,PH,2068,14852,14876
+ETTSwitch,303,AE-RPA combined,PH,2236,15020,15044
+ETTSwitch,303,AE-RPA combined,PH,2404,15188,15212
+ETTSwitch,303,AE-RPA combined,PH,2572,15356,15380
+ETTSwitch,303,AE-RPA combined,PH,2740,15524,15548
+ETTSwitch,303,AE-RPA combined,PH,2908,15692,15716
+ETTSwitch,303,AE-RPA combined,PH,3076,15860,15884
+ETTSwitch,303,AE-RPA combined,periodic,504,13288,13312
+ETTSwitch,303,AE-RPA combined,periodic,1008,13792,13816
+ETTSwitch,303,AE-RPA combined,periodic,1512,14296,14320
+ETTSwitch,303,AE-RPA combined,periodic,2016,14800,14824
+ETTSwitch,303,AE-RPA combined,periodic,2520,15304,15328
+ETTSwitch,303,AE-RPA combined,periodic,3024,15808,15832
+ETTSwitch,303,Periodic-refresh-only,periodic,504,13288,13312
+ETTSwitch,303,Periodic-refresh-only,periodic,1008,13792,13816
+ETTSwitch,303,Periodic-refresh-only,periodic,1512,14296,14320
+ETTSwitch,303,Periodic-refresh-only,periodic,2016,14800,14824
+ETTSwitch,303,Periodic-refresh-only,periodic,2520,15304,15328
+ETTSwitch,303,Periodic-refresh-only,periodic,3024,15808,15832
+ETTSwitch,303,Drift-refresh-only,PH,185,12969,12993
+ETTSwitch,303,Drift-refresh-only,PH,353,13137,13161
+ETTSwitch,303,Drift-refresh-only,PH,521,13305,13329
+ETTSwitch,303,Drift-refresh-only,PH,689,13473,13497
+ETTSwitch,303,Drift-refresh-only,PH,861,13645,13669
+ETTSwitch,303,Drift-refresh-only,PH,1029,13813,13837
+ETTSwitch,303,Drift-refresh-only,PH,1197,13981,14005
+ETTSwitch,303,Drift-refresh-only,PH,1367,14151,14175
+ETTSwitch,303,Drift-refresh-only,PH,1535,14319,14343
+ETTSwitch,303,Drift-refresh-only,PH,1703,14487,14511
+ETTSwitch,303,Drift-refresh-only,PH,1900,14684,14708
+ETTSwitch,303,Drift-refresh-only,PH,2068,14852,14876
+ETTSwitch,303,Drift-refresh-only,PH,2236,15020,15044
+ETTSwitch,303,Drift-refresh-only,PH,2404,15188,15212
+ETTSwitch,303,Drift-refresh-only,PH,2572,15356,15380
+ETTSwitch,303,Drift-refresh-only,PH,2740,15524,15548
+ETTSwitch,303,Drift-refresh-only,PH,2908,15692,15716
+ETTSwitch,303,Drift-refresh-only,PH,3076,15860,15884
+ControlledDrift,1,AE-RPA combined,PH,152,9736,9760
+ControlledDrift,1,AE-RPA combined,PH,333,9917,9941
+ControlledDrift,1,AE-RPA combined,PH,503,10087,10111
+ControlledDrift,1,AE-RPA combined,PH,671,10255,10279
+ControlledDrift,1,AE-RPA combined,PH,839,10423,10447
+ControlledDrift,1,AE-RPA combined,PH,1007,10591,10615
+ControlledDrift,1,AE-RPA combined,PH,1529,11113,11137
+ControlledDrift,1,AE-RPA combined,PH,1697,11281,11305
+ControlledDrift,1,AE-RPA combined,PH,1865,11449,11473
+ControlledDrift,1,AE-RPA combined,PH,2033,11617,11641
+ControlledDrift,1,AE-RPA combined,periodic,504,10088,10112
+ControlledDrift,1,AE-RPA combined,periodic,1008,10592,10616
+ControlledDrift,1,AE-RPA combined,periodic,1512,11096,11120
+ControlledDrift,1,AE-RPA combined,periodic,2016,11600,11624
+ControlledDrift,1,Periodic-refresh-only,periodic,504,10088,10112
+ControlledDrift,1,Periodic-refresh-only,periodic,1008,10592,10616
+ControlledDrift,1,Periodic-refresh-only,periodic,1512,11096,11120
+ControlledDrift,1,Periodic-refresh-only,periodic,2016,11600,11624
+ControlledDrift,1,Drift-refresh-only,PH,152,9736,9760
+ControlledDrift,1,Drift-refresh-only,PH,333,9917,9941
+ControlledDrift,1,Drift-refresh-only,PH,503,10087,10111
+ControlledDrift,1,Drift-refresh-only,PH,671,10255,10279
+ControlledDrift,1,Drift-refresh-only,PH,839,10423,10447
+ControlledDrift,1,Drift-refresh-only,PH,1007,10591,10615
+ControlledDrift,1,Drift-refresh-only,PH,1529,11113,11137
+ControlledDrift,1,Drift-refresh-only,PH,1697,11281,11305
+ControlledDrift,1,Drift-refresh-only,PH,1865,11449,11473
+ControlledDrift,1,Drift-refresh-only,PH,2033,11617,11641
+ControlledDrift,42,AE-RPA combined,PH,153,9737,9761
+ControlledDrift,42,AE-RPA combined,PH,321,9905,9929
+ControlledDrift,42,AE-RPA combined,PH,489,10073,10097
+ControlledDrift,42,AE-RPA combined,PH,657,10241,10265
+ControlledDrift,42,AE-RPA combined,PH,825,10409,10433
+ControlledDrift,42,AE-RPA combined,PH,993,10577,10601
+ControlledDrift,42,AE-RPA combined,PH,1281,10865,10889
+ControlledDrift,42,AE-RPA combined,PH,1450,11034,11058
+ControlledDrift,42,AE-RPA combined,PH,1618,11202,11226
+ControlledDrift,42,AE-RPA combined,PH,1786,11370,11394
+ControlledDrift,42,AE-RPA combined,PH,1954,11538,11562
+ControlledDrift,42,AE-RPA combined,PH,2122,11706,11730
+ControlledDrift,42,AE-RPA combined,PH,2291,11875,11899
+ControlledDrift,42,AE-RPA combined,periodic,504,10088,10112
+ControlledDrift,42,AE-RPA combined,periodic,1008,10592,10616
+ControlledDrift,42,AE-RPA combined,periodic,1512,11096,11120
+ControlledDrift,42,AE-RPA combined,periodic,2016,11600,11624
+ControlledDrift,42,Periodic-refresh-only,periodic,504,10088,10112
+ControlledDrift,42,Periodic-refresh-only,periodic,1008,10592,10616
+ControlledDrift,42,Periodic-refresh-only,periodic,1512,11096,11120
+ControlledDrift,42,Periodic-refresh-only,periodic,2016,11600,11624
+ControlledDrift,42,Drift-refresh-only,PH,153,9737,9761
+ControlledDrift,42,Drift-refresh-only,PH,321,9905,9929
+ControlledDrift,42,Drift-refresh-only,PH,489,10073,10097
+ControlledDrift,42,Drift-refresh-only,PH,657,10241,10265
+ControlledDrift,42,Drift-refresh-only,PH,825,10409,10433
+ControlledDrift,42,Drift-refresh-only,PH,993,10577,10601
+ControlledDrift,42,Drift-refresh-only,PH,1281,10865,10889
+ControlledDrift,42,Drift-refresh-only,PH,1450,11034,11058
+ControlledDrift,42,Drift-refresh-only,PH,1618,11202,11226
+ControlledDrift,42,Drift-refresh-only,PH,1786,11370,11394
+ControlledDrift,42,Drift-refresh-only,PH,1954,11538,11562
+ControlledDrift,42,Drift-refresh-only,PH,2122,11706,11730
+ControlledDrift,42,Drift-refresh-only,PH,2291,11875,11899
+ControlledDrift,89,AE-RPA combined,PH,154,9738,9762
+ControlledDrift,89,AE-RPA combined,PH,322,9906,9930
+ControlledDrift,89,AE-RPA combined,PH,511,10095,10119
+ControlledDrift,89,AE-RPA combined,PH,679,10263,10287
+ControlledDrift,89,AE-RPA combined,PH,847,10431,10455
+ControlledDrift,89,AE-RPA combined,PH,1015,10599,10623
+ControlledDrift,89,AE-RPA combined,PH,1429,11013,11037
+ControlledDrift,89,AE-RPA combined,PH,1597,11181,11205
+ControlledDrift,89,AE-RPA combined,PH,1765,11349,11373
+ControlledDrift,89,AE-RPA combined,PH,1933,11517,11541
+ControlledDrift,89,AE-RPA combined,PH,2101,11685,11709
+ControlledDrift,89,AE-RPA combined,periodic,504,10088,10112
+ControlledDrift,89,AE-RPA combined,periodic,1008,10592,10616
+ControlledDrift,89,AE-RPA combined,periodic,1512,11096,11120
+ControlledDrift,89,AE-RPA combined,periodic,2016,11600,11624
+ControlledDrift,89,Periodic-refresh-only,periodic,504,10088,10112
+ControlledDrift,89,Periodic-refresh-only,periodic,1008,10592,10616
+ControlledDrift,89,Periodic-refresh-only,periodic,1512,11096,11120
+ControlledDrift,89,Periodic-refresh-only,periodic,2016,11600,11624
+ControlledDrift,89,Drift-refresh-only,PH,154,9738,9762
+ControlledDrift,89,Drift-refresh-only,PH,322,9906,9930
+ControlledDrift,89,Drift-refresh-only,PH,511,10095,10119
+ControlledDrift,89,Drift-refresh-only,PH,679,10263,10287
+ControlledDrift,89,Drift-refresh-only,PH,847,10431,10455
+ControlledDrift,89,Drift-refresh-only,PH,1015,10599,10623
+ControlledDrift,89,Drift-refresh-only,PH,1429,11013,11037
+ControlledDrift,89,Drift-refresh-only,PH,1597,11181,11205
+ControlledDrift,89,Drift-refresh-only,PH,1765,11349,11373
+ControlledDrift,89,Drift-refresh-only,PH,1933,11517,11541
+ControlledDrift,89,Drift-refresh-only,PH,2101,11685,11709
+ControlledDrift,89,Drift-refresh-only,PH,2338,11922,11946
+ControlledDrift,202,AE-RPA combined,PH,163,9747,9771
+ControlledDrift,202,AE-RPA combined,PH,333,9917,9941
+ControlledDrift,202,AE-RPA combined,PH,505,10089,10113
+ControlledDrift,202,AE-RPA combined,PH,673,10257,10281
+ControlledDrift,202,AE-RPA combined,PH,841,10425,10449
+ControlledDrift,202,AE-RPA combined,PH,1009,10593,10617
+ControlledDrift,202,AE-RPA combined,PH,1266,10850,10874
+ControlledDrift,202,AE-RPA combined,PH,1448,11032,11056
+ControlledDrift,202,AE-RPA combined,PH,1616,11200,11224
+ControlledDrift,202,AE-RPA combined,PH,1784,11368,11392
+ControlledDrift,202,AE-RPA combined,PH,1952,11536,11560
+ControlledDrift,202,AE-RPA combined,PH,2120,11704,11728
+ControlledDrift,202,AE-RPA combined,PH,2291,11875,11899
+ControlledDrift,202,AE-RPA combined,periodic,504,10088,10112
+ControlledDrift,202,AE-RPA combined,periodic,1008,10592,10616
+ControlledDrift,202,AE-RPA combined,periodic,1512,11096,11120
+ControlledDrift,202,AE-RPA combined,periodic,2016,11600,11624
+ControlledDrift,202,Periodic-refresh-only,periodic,504,10088,10112
+ControlledDrift,202,Periodic-refresh-only,periodic,1008,10592,10616
+ControlledDrift,202,Periodic-refresh-only,periodic,1512,11096,11120
+ControlledDrift,202,Periodic-refresh-only,periodic,2016,11600,11624
+ControlledDrift,202,Drift-refresh-only,PH,163,9747,9771
+ControlledDrift,202,Drift-refresh-only,PH,333,9917,9941
+ControlledDrift,202,Drift-refresh-only,PH,505,10089,10113
+ControlledDrift,202,Drift-refresh-only,PH,673,10257,10281
+ControlledDrift,202,Drift-refresh-only,PH,841,10425,10449
+ControlledDrift,202,Drift-refresh-only,PH,1009,10593,10617
+ControlledDrift,202,Drift-refresh-only,PH,1266,10850,10874
+ControlledDrift,202,Drift-refresh-only,PH,1450,11034,11058
+ControlledDrift,202,Drift-refresh-only,PH,1618,11202,11226
+ControlledDrift,202,Drift-refresh-only,PH,1786,11370,11394
+ControlledDrift,202,Drift-refresh-only,PH,1954,11538,11562
+ControlledDrift,202,Drift-refresh-only,PH,2122,11706,11730
+ControlledDrift,202,Drift-refresh-only,PH,2291,11875,11899
+ControlledDrift,303,AE-RPA combined,PH,155,9739,9763
+ControlledDrift,303,AE-RPA combined,PH,334,9918,9942
+ControlledDrift,303,AE-RPA combined,PH,503,10087,10111
+ControlledDrift,303,AE-RPA combined,PH,671,10255,10279
+ControlledDrift,303,AE-RPA combined,PH,839,10423,10447
+ControlledDrift,303,AE-RPA combined,PH,1008,10592,10616
+ControlledDrift,303,AE-RPA combined,PH,1280,10864,10888
+ControlledDrift,303,AE-RPA combined,PH,1529,11113,11137
+ControlledDrift,303,AE-RPA combined,PH,1697,11281,11305
+ControlledDrift,303,AE-RPA combined,PH,1902,11486,11510
+ControlledDrift,303,AE-RPA combined,PH,2070,11654,11678
+ControlledDrift,303,AE-RPA combined,PH,2263,11847,11871
+ControlledDrift,303,AE-RPA combined,periodic,504,10088,10112
+ControlledDrift,303,AE-RPA combined,periodic,1512,11096,11120
+ControlledDrift,303,AE-RPA combined,periodic,2016,11600,11624
+ControlledDrift,303,Periodic-refresh-only,periodic,504,10088,10112
+ControlledDrift,303,Periodic-refresh-only,periodic,1008,10592,10616
+ControlledDrift,303,Periodic-refresh-only,periodic,1512,11096,11120
+ControlledDrift,303,Periodic-refresh-only,periodic,2016,11600,11624
+ControlledDrift,303,Drift-refresh-only,PH,155,9739,9763
+ControlledDrift,303,Drift-refresh-only,PH,334,9918,9942
+ControlledDrift,303,Drift-refresh-only,PH,503,10087,10111
+ControlledDrift,303,Drift-refresh-only,PH,671,10255,10279
+ControlledDrift,303,Drift-refresh-only,PH,839,10423,10447
+ControlledDrift,303,Drift-refresh-only,PH,1008,10592,10616
+ControlledDrift,303,Drift-refresh-only,PH,1280,10864,10888
+ControlledDrift,303,Drift-refresh-only,PH,1529,11113,11137
+ControlledDrift,303,Drift-refresh-only,PH,1697,11281,11305
+ControlledDrift,303,Drift-refresh-only,PH,1902,11486,11510
+ControlledDrift,303,Drift-refresh-only,PH,2070,11654,11678
+ControlledDrift,303,Drift-refresh-only,PH,2263,11847,11871

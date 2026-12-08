@@ -1,0 +1,5 @@
+model,schedule_seed,model_seed,gate,ph_threshold,ph_multiplier,cooldown_hours,periodic_interval,drift_events,periodic_events,gradient_samples,local_gradient_samples,cloud_gradient_samples,budget_equalizer_samples,parameter_updates
+AE-RPA combined,20261119.0,45.9,0.9925,1.237204796075821,5.0,168.0,504.0,11.27,4.0,11378.55,2352.73,9025.82,0.0,2383.27
+Drift-refresh-only,20261119.0,45.9,0.9925,1.237204796075821,5.0,168.0,504.0,11.27,0.0,10358.55,2356.73,8001.82,0.0,2379.27
+Local-update-only,20261119.0,45.9,0.9925,1.237204796075821,5.0,168.0,504.0,0.0,0.0,2368.0,2368.0,0.0,0.0,2368.0
+Periodic-refresh-only,20261119.0,45.9,0.9925,1.237204796075821,5.0,168.0,504.0,0.0,4.0,3388.0,2364.0,1024.0,0.0,2372.0

@@ -1,0 +1,52 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.0.2",
+  "pandas": "3.0.1",
+  "matplotlib": "3.9.2",
+  "scipy": "1.14.1",
+  "scikit_learn": "1.5.1",
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "D:\\CodexProjects\\invention\u8bba\u6587\\work\\revision_20261120\\deps\\numpy.libs\\libscipy_openblas64_-caad452230ae4ddb57899b8b3a33c55c.dll",
+      "version": "0.3.27",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "vcomp",
+      "filepath": "D:\\CodexProjects\\invention\u8bba\u6587\\work\\revision_20261120\\deps\\sklearn\\.libs\\vcomp140.dll",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "D:\\CodexProjects\\invention\u8bba\u6587\\work\\revision_20261120\\deps\\scipy.libs\\libscipy_openblas-5b1ec8b915dfb81d11cebc0788069d2d.dll",
+      "version": "0.3.27.dev",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "verified_prefix_models": [
+    "Persistence",
+    "Residual Ridge-ARX (gated)",
+    "DLinear-style residual (gated)",
+    "Delayed online SGD residual",
+    "Delayed fast-slow residual",
+    "Static RPA observer (gated)",
+    "Static RPA observer (ungated)",
+    "AE-RPA observer (gated)",
+    "AE-RPA observer (lambda=1)"
+  ],
+  "fixed_matches": 103,
+  "irregular_matches_in_both_ph_policies": 738
+}

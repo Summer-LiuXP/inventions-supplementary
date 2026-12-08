@@ -1,0 +1,86 @@
+{
+  "ControlledDrift": [
+    {
+      "dataset": "ControlledDrift",
+      "model": "Periodic-refresh-only",
+      "RMSE_mean": 1.2725264941778687,
+      "RMSE_std": 0.04785678975220595,
+      "MAE_mean": 0.9326051473617554,
+      "MAE_std": 0.033144667744636536,
+      "MASE_mean": 1.0141408443450928,
+      "MASE_std": 0.036042433232069016
+    },
+    {
+      "dataset": "ControlledDrift",
+      "model": "AE-RPA combined",
+      "RMSE_mean": 1.2725938388091993,
+      "RMSE_std": 0.04783769863274453,
+      "MAE_mean": 0.932608962059021,
+      "MAE_std": 0.0330607146024704,
+      "MASE_mean": 1.014145016670227,
+      "MASE_std": 0.035951144993305206
+    },
+    {
+      "dataset": "ControlledDrift",
+      "model": "Local-update-only",
+      "RMSE_mean": 1.2726121458167727,
+      "RMSE_std": 0.04785839300877204,
+      "MAE_mean": 0.9327014088630676,
+      "MAE_std": 0.03313969448208809,
+      "MASE_mean": 1.0142453908920288,
+      "MASE_std": 0.03603702038526535
+    },
+    {
+      "dataset": "ControlledDrift",
+      "model": "Drift-refresh-only",
+      "RMSE_mean": 1.273440673865759,
+      "RMSE_std": 0.0478771774441816,
+      "MAE_mean": 0.933863639831543,
+      "MAE_std": 0.03310324251651764,
+      "MASE_mean": 1.0155093669891357,
+      "MASE_std": 0.035997383296489716
+    }
+  ],
+  "ETTSwitch": [
+    {
+      "dataset": "ETTSwitch",
+      "model": "Local-update-only",
+      "RMSE_mean": 4.530876585341836,
+      "RMSE_std": 0.029085530326129507,
+      "MAE_mean": 3.111952781677246,
+      "MAE_std": 0.028123458847403526,
+      "MASE_mean": 1.2686587572097778,
+      "MASE_std": 0.011465177871286869
+    },
+    {
+      "dataset": "ETTSwitch",
+      "model": "Periodic-refresh-only",
+      "RMSE_mean": 4.531331743349541,
+      "RMSE_std": 0.029094159395607375,
+      "MAE_mean": 3.1122324466705322,
+      "MAE_std": 0.0281713604927063,
+      "MASE_mean": 1.2687727212905884,
+      "MASE_std": 0.011484703980386257
+    },
+    {
+      "dataset": "ETTSwitch",
+      "model": "AE-RPA combined",
+      "RMSE_mean": 4.5330460059255175,
+      "RMSE_std": 0.029696362226693897,
+      "MAE_mean": 3.1134238243103027,
+      "MAE_std": 0.0287670586258173,
+      "MASE_mean": 1.2692583799362183,
+      "MASE_std": 0.011727539822459221
+    },
+    {
+      "dataset": "ETTSwitch",
+      "model": "Drift-refresh-only",
+      "RMSE_mean": 4.539178200675512,
+      "RMSE_std": 0.02740644246383475,
+      "MAE_mean": 3.122192621231079,
+      "MAE_std": 0.025789912790060043,
+      "MASE_mean": 1.272833228111267,
+      "MASE_std": 0.0105138523504138
+    }
+  ]
+}

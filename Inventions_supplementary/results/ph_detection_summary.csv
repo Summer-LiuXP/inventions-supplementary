@@ -1,0 +1,3 @@
+dataset,true_switches_mean,drift_events_mean,detected_switches_mean,missed_switches_mean,false_drifts_mean,median_detection_delay_hours,detection_rate
+ControlledDrift,4.0,11.8,3.0,1.0,8.8,57.2,0.75
+ETTSwitch,20.0,17.6,17.6,2.4,0.0,22.0,0.8800000000000001

@@ -1,0 +1,10 @@
+component,bytes,description,KiB
+Adapter parameters (48 coefficients + intercept),196,float32 cloud-to-edge return payload,0.19140625
+Fixed random projection and attention matrices,3904,"W_in, W_q, W_k, and W_v",3.8125
+Fixed positional embedding,1536,24 x 16 float32 values,1.5
+Current raw 24 h measured window,672,seven measured variables retained locally,0.65625
+Processed 24 h feature window,1248,measured variables plus six cyclical time features,1.21875
+Maximum replay buffer,73728,384 compact 48-float embeddings,72.0
+Released replay residual targets,1536,released supervised residual labels,1.5
+Delayed feature-and-target queue,4704,24 delayed embedding-plus-target pairs,4.59375
+Total persistent edge buffer estimate,87524,"Adapter, fixed encoder, current raw window, and replay buffer",85.47265625

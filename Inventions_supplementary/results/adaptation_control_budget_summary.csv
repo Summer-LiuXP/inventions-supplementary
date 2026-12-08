@@ -1,0 +1,9 @@
+dataset,model,gradient_samples_mean,gradient_samples_std,local_gradient_samples_mean,cloud_gradient_samples_mean,budget_equalizer_samples_mean,drift_events_mean,periodic_events_mean,parameter_updates_mean
+ControlledDrift,AE-RPA combined,11068.2,848.7492097508136,2353.4,8714.8,0.0,10.95,3.65,2382.6
+ControlledDrift,Drift-refresh-only,11068.2,848.7492097508136,3447.3,7620.9,1228.9,11.3,0.0,2255.5
+ControlledDrift,Local-update-only,11068.2,848.7492097508136,11068.2,0.0,8700.2,0.0,0.0,2466.0
+ControlledDrift,Periodic-refresh-only,11068.2,848.7492097508136,10044.2,1024.0,7680.2,0.0,4.0,2460.4
+ETTSwitch,AE-RPA combined,17445.35,370.1360027426616,3144.65,14300.7,0.0,17.35,6.0,3191.35
+ETTSwitch,Drift-refresh-only,17445.35,370.1360027426616,4786.45,12658.9,1738.9,17.3,0.0,3105.1
+ETTSwitch,Local-update-only,17445.35,370.1360027426616,17445.35,0.0,14277.35,0.0,0.0,3299.0
+ETTSwitch,Periodic-refresh-only,17445.35,370.1360027426616,15909.35,1536.0,12747.35,0.0,6.0,3293.0

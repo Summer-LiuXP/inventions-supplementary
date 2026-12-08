@@ -1,0 +1,11 @@
+dataset,previous_block,next_block,last_eligible_target_row,first_next_issue_row,omitted_window_starts
+ETTh1,training,validation,10445,10446,24
+ETTh1,validation,test,13919,13920,24
+ETTh2,training,validation,10445,10446,24
+ETTh2,validation,test,13919,13920,24
+ETTm1,training,validation,10445,10446,24
+ETTm1,validation,test,13919,13920,24
+ETTSwitch,training,validation,9593,9594,24
+ETTSwitch,validation,test,12783,12784,24
+ControlledDrift,training,validation,7193,7194,24
+ControlledDrift,validation,test,9583,9584,24

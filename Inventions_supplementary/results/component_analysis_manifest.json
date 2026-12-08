@@ -1,0 +1,35 @@
+{
+  "sensitivity_seeds": [
+    1,
+    42,
+    89,
+    202,
+    303
+  ],
+  "boundary_windows_hours": [
+    24,
+    48,
+    168
+  ],
+  "ph_multipliers": [
+    3.0,
+    5.0,
+    7.0
+  ],
+  "cooldowns_hours": [
+    84,
+    168,
+    336
+  ],
+  "switch_intervals_hours": [
+    168,
+    336,
+    504
+  ],
+  "runtime_environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "win32",
+    "processor": "Intel64 Family 6 Model 191 Stepping 2, GenuineIntel"
+  },
+  "note": "Runtime values are software-environment proxies and are not presented as embedded-hardware measurements."
+}

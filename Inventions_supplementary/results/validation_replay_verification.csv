@@ -1,0 +1,36 @@
+dataset,model,original_RMSE,replay_RMSE,absolute_difference,prediction_max_abs_difference
+ETTh1,Persistence,2.237024190595417,2.237024190595417,0.0,
+ETTh1,Residual Ridge-ARX (gated),2.2432217754534234,2.2432217754534234,0.0,
+ETTh1,DLinear-style residual (gated),2.210911619216897,2.210911619216897,0.0,
+ETTh1,Delayed online SGD residual,2.2432217754534234,2.2432217754534234,0.0,
+ETTh1,Delayed fast-slow residual,2.2432217754534234,2.2432217754534234,0.0,
+ETTh1,fastslow_vs_ridge_max_abs,,,,0.0
+ETTh1,sgd_vs_ridge_max_abs,,,,1.9073486328125e-06
+ETTh2,Persistence,4.765758074794169,4.765758074794169,0.0,
+ETTh2,Residual Ridge-ARX (gated),4.39252818932821,4.39252818932821,0.0,
+ETTh2,DLinear-style residual (gated),4.431989445078155,4.431989445078155,0.0,
+ETTh2,Delayed online SGD residual,4.39252818932821,4.39252818932821,0.0,
+ETTh2,Delayed fast-slow residual,4.39252818932821,4.39252818932821,0.0,
+ETTh2,fastslow_vs_ridge_max_abs,,,,4.76837158203125e-06
+ETTh2,sgd_vs_ridge_max_abs,,,,4.76837158203125e-06
+ETTm1,Persistence,2.2434294447732333,2.2434294447732333,0.0,
+ETTm1,Residual Ridge-ARX (gated),2.2488633569684557,2.2488633569684553,4.440892098500626e-16,
+ETTm1,DLinear-style residual (gated),2.2425266766954897,2.2425266766954897,0.0,
+ETTm1,Delayed online SGD residual,2.2488633569684557,2.2488633569684553,4.440892098500626e-16,
+ETTm1,Delayed fast-slow residual,2.2488633569684557,2.2488633569684553,4.440892098500626e-16,
+ETTm1,fastslow_vs_ridge_max_abs,,,,1.9073486328125e-06
+ETTm1,sgd_vs_ridge_max_abs,,,,1.9073486328125e-06
+ETTSwitch,Persistence,4.51458601564974,4.51458601564974,0.0,
+ETTSwitch,Residual Ridge-ARX (gated),4.682994457397179,4.682994457397179,0.0,
+ETTSwitch,DLinear-style residual (gated),4.646138727160596,4.646138727160596,0.0,
+ETTSwitch,Delayed online SGD residual,4.683282404359094,4.683282404359094,0.0,
+ETTSwitch,Delayed fast-slow residual,4.683282404359094,4.683282404359094,0.0,
+ETTSwitch,fastslow_vs_ridge_max_abs,,,,6.155312538146973
+ETTSwitch,sgd_vs_ridge_max_abs,,,,6.155312538146973
+ControlledDrift,Persistence,1.2560225361484825,1.2560225361484825,0.0,
+ControlledDrift,Residual Ridge-ARX (gated),2.084201275907894,2.084201275907894,0.0,
+ControlledDrift,DLinear-style residual (gated),1.9736705627304163,1.9736705627304165,2.220446049250313e-16,
+ControlledDrift,Delayed online SGD residual,1.2847196538859404,1.2847196538859404,0.0,
+ControlledDrift,Delayed fast-slow residual,1.276916945893945,1.276916945893945,0.0,
+ControlledDrift,fastslow_vs_ridge_max_abs,,,,5.351804733276367
+ControlledDrift,sgd_vs_ridge_max_abs,,,,5.946450233459473

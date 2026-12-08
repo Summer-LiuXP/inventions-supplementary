@@ -1,0 +1,6 @@
+operation,batch_size,median_ms,p95_ms,per_unit_ms,repeats,environment
+Adapter inference per window,4096,0.017499998648418114,0.01939000176207628,4.2724606075239535e-06,7,Python CPU software proxy
+Local SGD update per released sample,1,0.011600001016631722,0.015490001533180475,0.011600001016631722,15,Python CPU software proxy
+Cloud update over 384 replay samples,1,0.013900000340072438,0.01420000262442045,0.013900000340072438,15,Python CPU software proxy
+RPA feature extraction per 256-window batch,256,0.8256999972218182,1.022640000155661,0.0032253906141477273,7,Python CPU software proxy
+RPA batch memory proxy (retained output),256,,,,1,tracemalloc_current=50840; peak=1780952; rss_delta=unavailable

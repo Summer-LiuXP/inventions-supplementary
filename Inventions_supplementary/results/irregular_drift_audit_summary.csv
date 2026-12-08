@@ -1,0 +1,5 @@
+dataset,model,gradient_samples_mean,gradient_samples_std,local_gradient_samples_mean,cloud_gradient_samples_mean,budget_equalizer_samples_mean,drift_events_mean,periodic_events_mean,parameter_updates_mean,n_runs,true_switches_mean,detected_switches_mean,missed_switches_mean,false_monitor_events_mean,median_detection_delay_hours_mean,detection_rate
+IrregularDrift,AE-RPA combined,11378.55,733.1793967220967,2352.73,9025.82,0.0,11.27,4.0,2383.27,100.0,4.8,3.67,1.13,7.6,50.73,0.7645833333333334
+IrregularDrift,Drift-refresh-only,11378.55,733.1793967220967,3972.39,7406.16,1769.47,11.31,0.0,2245.61,100.0,4.8,3.71,1.09,7.6,51.805,0.7729166666666667
+IrregularDrift,Local-update-only,11378.55,733.1793967220967,11378.55,0.0,9010.55,0.0,0.0,2466.0,,,,,,,
+IrregularDrift,Periodic-refresh-only,11378.55,733.1793967220967,10354.55,1024.0,7990.55,0.0,4.0,2461.0,,,,,,,
