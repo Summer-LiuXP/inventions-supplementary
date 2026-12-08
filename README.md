@@ -1,4 +1,4 @@
-# Inventions 4639442 supplementary files
+# Inventions supplementary files
 
 This repository layout accompanies the 30 November 2026 revision.
 Open the individual files below or follow the reproduction instructions in the package README.
