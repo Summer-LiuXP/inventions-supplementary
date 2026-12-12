@@ -1,4 +1,4 @@
-# Inventions supplementary
+#  Supplementary
 
 Supplementary data, code and results for:
 
